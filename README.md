@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mohammedsadek483-oss/mohammedsadek483-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# HELLO, I'M
+# Mohammed Sadek
 
-Here are some ideas to get you started:
+### ICT Student | Aspiring Web Developer | Learner
+*Hnila, Teknaf, Cox's Bazar, Bangladesh*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+> I have completed my ICT course. Now I am starting my Lab Class and learning Web Development, GitHub and Freelancing.
+
+---
+
+### 🎓 At a glance
+
+- *Currently:* ICT Completed, Lab Class Starting Soon
+- *Learning:* HTML, CSS, JavaScript, Git & GitHub
+- *Goal:* Become a skilled Freelancer on Upwork
+- *Location:* Hnila, Teknaf, Cox's Bazar, Bangladesh*
+
+---
+
+### 🛠️ Skills
+
+- *Web:* HTML, CSS, JavaScript
+- *Office:* MS Word, Excel, PowerPoint
+- *Other:* Data Entry, Canva, Internet Research
+
+---
+
+### 🌱 My Learning Journey
+
+- ✅ ICT Course Completed
+- 🔄 Lab Class - Starting Soon
+- 🔄 Upwork Profile Setup
+- ⏳ First Web Project - Coming Soon
+
+---
+
+### 📫 Connect With Me
+
+- *GitHub:* @mohammedsadek483-oss
+- *Location:* Hnila,Teknaf,Cox's Bazar, Bangladesh*
+
+> "Every expert was once a beginner."
