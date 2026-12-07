@@ -1,46 +1,33 @@
-<div align="center">
+# 👋 HELLO, I'M MOHAMMED SADEK
 
-# HELLO, I'M
-# Mohammed Sadek
-
-### ICT Student | Aspiring Web Developer | Learner
-*Hnila, Teknaf, Cox's Bazar, Bangladesh*
-
-</div>
-
-> I have completed my ICT course. Now I am starting my Lab Class and learning Web Development, GitHub and Freelancing.
+### 🚀 Junior Web Developer | HTML • CSS • JavaScript | Teknaf, Cox's Bazar
 
 ---
 
-### 🎓 At a glance
+## 👨‍💻 ABOUT ME
 
-- *Currently:* ICT Completed, Lab Class Starting Soon
-- *Learning:* HTML, CSS, JavaScript, Git & GitHub
-- *Goal:* Become a skilled Freelancer on Upwork
-- *Location:* Hnila, Teknaf, Cox's Bazar, Bangladesh*
+Hi, I'm *Mohammed Sadek* from *Hnila, Teknaf, Cox's Bazar, Bangladesh* 🇧🇩
 
----
+I am a passionate *Junior Web Developer* focused on building clean, responsive and user-friendly websites. I love to learn new technologies every day and turn ideas into real websites.
 
-### 🛠️ Skills
-
-- *Web:* HTML, CSS, JavaScript
-- *Office:* MS Word, Excel, PowerPoint
-- *Other:* Data Entry, Canva, Internet Research
+> "Every expert was once a beginner. I am learning, building and growing every day."
 
 ---
 
-### 🌱 My Learning Journey
+## 🛠️ SKILLS & TECHNOLOGIES
 
-- ✅ ICT Course Completed
-- 🔄 Lab Class - Starting Soon
-- 🔄 Upwork Profile Setup
-- ⏳ First Web Project - Coming Soon
+- ✅ *Frontend:* HTML5, CSS3, JavaScript
+- ✅ *Tools:* Git, GitHub, VS Code, Chrome DevTools
+- 🌱 *Currently Learning:* React.js & Responsive Design
+- 🎯 *Goal:* Become a Full-Stack Developer & Work on Upwork
 
 ---
 
-### 📫 Connect With Me
+## 📫 CONNECT WITH ME
 
-- *GitHub:* @mohammedsadek483-oss
-- *Location:* Hnila,Teknaf,Cox's Bazar, Bangladesh*
+- 📧 *Email:* mdfoysal.teknaf@gmail.com
+- 📍 *Location:* Hnila, Teknaf, Cox's Bazar, Chittagong, Bangladesh
 
-> "Every expert was once a beginner."
+---
+
+⭐ *If you like my profile, please give a star!*
