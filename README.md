@@ -48,7 +48,7 @@ I'm a passionate *Junior Web Developer* from Teknaf. I love to create clean, bea
 
 - 📍 *Location:* Hnila, Teknaf, Cox's Bazar
 - 💼 *Upwork:* Available For Work
-- 📧 *Email:* Put Your Email Here
+- 📧 *Email:* mohammedsadek483@gmail.com
 
 ---
 
