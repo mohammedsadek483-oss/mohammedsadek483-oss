@@ -1,33 +1,57 @@
 # 👋 HELLO, I'M MOHAMMED SADEK
 
-### 🚀 Junior Web Developer | HTML • CSS • JavaScript | Teknaf, Cox's Bazar
+### ✨ Junior Web Developer | Dream Big, Build Bigger ✨
+### 📍 Hnila, Teknaf, Cox's Bazar, Bangladesh 🇧🇩
 
 ---
 
-## 👨‍💻 ABOUT ME
+### 👨‍💻 ABOUT ME
 
-Hi, I'm *Mohammed Sadek* from *Hnila, Teknaf, Cox's Bazar, Bangladesh* 🇧🇩
+Hi, I'm *Mohammed Sadek* 👋
 
-I am a passionate *Junior Web Developer* focused on building clean, responsive and user-friendly websites. I love to learn new technologies every day and turn ideas into real websites.
+I'm a passionate *Junior Web Developer* from Teknaf. I love to create clean, beautiful, and responsive websites. I am learning something new every day and working hard to become a better developer.
 
-> "Every expert was once a beginner. I am learning, building and growing every day."
-
----
-
-## 🛠️ SKILLS & TECHNOLOGIES
-
-- ✅ *Frontend:* HTML5, CSS3, JavaScript
-- ✅ *Tools:* Git, GitHub, VS Code, Chrome DevTools
-- 🌱 *Currently Learning:* React.js & Responsive Design
-- 🎯 *Goal:* Become a Full-Stack Developer & Work on Upwork
+> "I did not come here to give up, I came here to win." 💪
 
 ---
 
-## 📫 CONNECT WITH ME
+### 🛠️ MY SKILLS
 
-- 📧 *Email:* mdfoysal.teknaf@gmail.com
-- 📍 *Location:* Hnila, Teknaf, Cox's Bazar, Chittagong, Bangladesh
+- *Languages:* HTML5 | CSS3 | JavaScript
+- *Tools:* Git | GitHub | VS Code | Chrome DevTools
+- *Currently Learning:* React.js & Modern Design
+- *Future Goal:* Full-Stack Developer & Top Rated on Upwork
 
 ---
 
-⭐ *If you like my profile, please give a star!*
+### 🔥 WHAT I DO
+
+- ✅ Responsive Website Design
+- ✅ Landing Page Design
+- ✅ Portfolio Website
+- ✅ Bug Fixing & Website Customization
+
+---
+
+### 🚀 MY PROJECTS
+
+| Project | Status |
+| :--- | :--- |
+| Personal Portfolio | ✅ Done |
+| Modern Landing Page | ✅ Done |
+| E-commerce Website | 🔥 Coming Soon |
+| Full-Stack Project | 🌱 Learning |
+
+---
+
+### 📫 CONNECT WITH ME
+
+- 📍 *Location:* Hnila, Teknaf, Cox's Bazar
+- 💼 *Upwork:* Available For Work
+- 📧 *Email:* Put Your Email Here
+
+---
+
+### ⭐ THANK YOU FOR VISITING MY PROFILE!
+
+*If you like my work, please give a ⭐ Star & Follow Me!*
