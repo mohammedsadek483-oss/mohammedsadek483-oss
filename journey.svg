@@ -1,24 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" role="img" aria-label="My journey. Done: training and first projects. Now: React.js and Spoken English. Next: full-stack developer.">
-<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle}.b{font-weight:700}.s{fill:#cfe4df;font-size:17px}</style>
-<defs><radialGradient id="k" cx=".82" cy=".45" r=".75"><stop stop-color="#17605a"/><stop offset=".5" stop-color="#0b2f31"/><stop offset="1" stop-color="#061719"/></radialGradient></defs>
-<rect width="800" height="240" rx="16" fill="url(#k)"/>
-<path d="M140 68h520" stroke="#62e6c0" stroke-width="3" opacity=".5"/>
-<circle cx="140" cy="68" r="38" fill="#061719" stroke="#62e6c0" stroke-width="3"/>
-<path transform="translate(119 48)" d="M8 22l9 9 17-20" fill="none" stroke="#62e6c0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="140" y="134" font-size="15" class="b" style="fill:#62e6c0" letter-spacing="3">DONE</text>
-<text x="140" y="164" font-size="26" class="b">Trained</text>
-<text x="140" y="192" class="s">Mechanic, ICT, CHW, LIT</text>
-<text x="140" y="216" class="s">Portfolio and landing page</text>
-<circle cx="400" cy="68" r="38" fill="#061719" stroke="#8fd3ff" stroke-width="3"/>
-<path transform="translate(379 48)" d="M14 9L3 20l11 11M28 9l11 11-11 11" fill="none" stroke="#8fd3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="400" y="134" font-size="15" class="b" style="fill:#8fd3ff" letter-spacing="3">NOW</text>
-<text x="400" y="164" font-size="26" class="b">Growing</text>
-<text x="400" y="192" class="s">React.js and modern design</text>
-<text x="400" y="216" class="s">Spoken English, CNRS lab</text>
-<circle cx="660" cy="68" r="38" fill="#061719" stroke="#ffb65c" stroke-width="3"/>
-<path transform="translate(639 48)" d="M5 35L21 5l16 30-16-8z" fill="none" stroke="#ffb65c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="660" y="134" font-size="15" class="b" style="fill:#ffb65c" letter-spacing="3">NEXT</text>
-<text x="660" y="164" font-size="26" class="b">Full-stack</text>
-<text x="660" y="192" class="s">Full-stack developer</text>
-<text x="660" y="216" class="s">Top Rated on Upwork</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" role="img" aria-label="Journey. Done: training and first websites. Now: React.js, design and Spoken English. Next: full-stack and Top Rated on Upwork.">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff;font-size:19px;text-anchor:middle}.b{font-weight:700;font-size:28px;fill:currentColor}@keyframes t{50%{opacity:.55}}.t{animation:t 4s infinite}@keyframes h{0%,100%{opacity:.1}50%{opacity:.3}}.h{animation:h 5s infinite}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="k" x2="0" y2="1"><stop stop-color="#070b2b"/><stop offset=".6" stop-color="#1c2a78"/><stop offset="1" stop-color="#5a3f9e"/></linearGradient><pattern id="p" width="190" height="130" patternUnits="userSpaceOnUse"><g fill="#fff"><circle cx="18" cy="22" r="1.3"/><circle cx="74" cy="64" r=".9"/><circle cx="121" cy="16" r="1.6"/><circle cx="160" cy="88" r="1"/><circle cx="45" cy="108" r="1.2"/><circle cx="102" cy="99" r=".8"/></g></pattern><g id="q" stroke="currentColor"><path stroke-width="4" d="M0 222V170"/><circle cy="222" r="13" fill="currentColor" stroke="#070b2b" stroke-width="4"/><rect x="-108" y="46" width="216" height="126" rx="18" fill="#070b2b" fill-opacity=".85" stroke-width="1.5"/></g><clipPath id="c"><rect width="1000" height="310" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)">
+<path fill="url(#k)" d="M0 0h1000v310H0z"/><path class="t" fill="url(#p)" d="M0 0h1000v310H0z"/>
+<path fill="#fff3c9" opacity=".2" class="h" d="M892 92L0 0v190z"/><path fill="#10205f" d="M0 200h1000v120H0z"/><path fill="#2a2468" d="M770 224q50-52 120-48 80 0 110 30v18z"/>
+<path fill="#fff" d="M872 112h40l12 76h-64z"/><path fill="#ff7a59" d="M869 132h46l4 20h-54zM862 172h60l3 16h-66zM868 78l24-22 24 22z"/><path fill="#ffd166" d="M876 78h32v34h-32z"/>
+<path fill="none" stroke="#ffd166" stroke-width="4" stroke-dasharray="4 14" stroke-linecap="round" d="M20 236q65-30 130-12t135 12 135-12 135 12 135-12 110 6"/>
+<g color="#9dffb0" transform="translate(150 0)"><use href="#q"/><text y="86" class="b">Done</text><text y="118">Trained and built</text><text y="144">first websites</text></g>
+<g color="#6ee7ff" transform="translate(420 0)"><use href="#q"/><text y="86" class="b">Now</text><text y="118">React.js, design</text><text y="144">and Spoken English</text></g>
+<g color="#ffd166" transform="translate(690 0)"><use href="#q"/><text y="86" class="b">Next</text><text y="118">Full-stack and Top</text><text y="144">Rated on Upwork</text></g>
+<path fill="#081240" d="M0 272q50-18 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0v60H0z"/>
+</g>
 </svg>
