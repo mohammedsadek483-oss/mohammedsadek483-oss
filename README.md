@@ -1,43 +1,37 @@
-<p align="center"><img src="banner.svg" width="100%" alt="Mohammed Sadek, Junior Web Developer. HTML5, CSS3, JavaScript. Available for work."></p>
+<p align="center"><img src="banner.svg" width="100%" alt="Mohammed Sadek, Junior Web Developer from Teknaf, Cox's Bazar"></p>
 
 <p align="center">
-  <a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/"><b>My portfolio</b></a> &nbsp;·&nbsp;
-  <a href="mailto:mohammedsadek483@gmail.com"><b>Email me</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/mohammedsadek483-oss/Mohammed-Sadek"><b>My CV</b></a>
+  <a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/"><img src="https://img.shields.io/badge/My_portfolio-ff7a59?style=for-the-badge" alt="My portfolio" height="34"></a>
+  <a href="mailto:mohammedsadek483@gmail.com"><img src="https://img.shields.io/badge/Email_me-1c2a78?style=for-the-badge" alt="Email me" height="34"></a>
+  <a href="https://github.com/mohammedsadek483-oss/Mohammed-Sadek"><img src="https://img.shields.io/badge/My_CV-5a3f9e?style=for-the-badge" alt="My CV" height="34"></a>
 </p>
 
 <p align="center">
-  I am a Junior Web Developer from Teknaf. I love to create clean, beautiful and responsive websites.<br>
-  I learn something new every day and work hard to become a better developer.
+  I love to create clean, beautiful and responsive websites.<br>
+  I learn something new every day and work hard to become a better developer.<br><br>
+  <b>"I did not come here to give up, I came here to win."</b>
 </p>
 
-> I did not come here to give up, I came here to win.
-
-## At a glance
-
-- **Languages:** HTML5, CSS3, JavaScript
-- **Tools:** Git, GitHub, VS Code, Chrome DevTools
-- **Learning now:** React.js, modern design and Spoken English
-- **Current activity:** lab class at CNRS
-- **Goal:** Full-Stack Developer and Top Rated on Upwork
-- **Location:** Hnila, Teknaf, Cox's Bazar, Bangladesh
-
-## What I do
-
-<p align="center"><img src="services.svg" width="100%" alt="Responsive websites, landing pages, portfolio websites, bug fixing and website customization."></p>
+<p align="center"><img src="stats.svg" width="100%" alt="5 trainings done, 3 web languages, 2 projects done, 4 services, learning React, open to work"></p>
 
 ## My projects
 
-| Project | Status |
+<p align="center"><a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/"><img src="projects.svg" width="100%" alt="Personal Portfolio: done. Modern Landing Page: done. E-commerce Website: coming soon. Full-Stack Project: learning."></a></p>
+
+## What I do
+
+| Service | What you get |
 | --- | --- |
-| Personal Portfolio | Done |
-| Modern Landing Page | Done |
-| E-commerce Website | Coming soon |
-| Full-Stack Project | Learning |
+| **Responsive websites** | A site that looks good on phone and computer |
+| **Landing pages** | One clear page for one goal |
+| **Portfolio websites** | A place to show your work online |
+| **Bug fixing** | Repair and customization for your website |
+
+**My tools:** HTML5, CSS3, JavaScript, Git, GitHub, VS Code, Chrome DevTools
 
 ## My training
 
-<p align="center"><img src="training.svg" width="100%" alt="Six training cards. The same list is in the table below."></p>
+<p align="center"><img src="training.svg" width="100%" alt="Six lanterns with my training. The same list is in the text below."></p>
 
 <details>
 <summary>Read my training as text</summary>
@@ -55,10 +49,8 @@
 
 ## My journey
 
-<p align="center"><img src="journey.svg" width="100%" alt="Done: training and first projects. Now: React.js, modern design and Spoken English. Next: full-stack developer, Top Rated on Upwork."></p>
+<p align="center"><img src="journey.svg" width="100%" alt="Done: training and first websites. Now: React.js, design and Spoken English. Next: full-stack developer and Top Rated on Upwork."></p>
 
-## Contact me
+## Work with me
 
-I am available for work on Upwork. Do you have a website idea or a job for me? Write to [mohammedsadek483@gmail.com](mailto:mohammedsadek483@gmail.com).
-
-Thank you for visiting. If you like my work, please give a star and follow me.
+I am available for work. Do you have a website idea or a job for me? Write to [mohammedsadek483@gmail.com](mailto:mohammedsadek483@gmail.com).
