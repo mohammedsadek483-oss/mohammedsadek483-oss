@@ -1,23 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 255" role="img" aria-label="My training. The same list is in the table below.">
-<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff}.b{font-weight:700}.s{fill:#cfe4df}</style>
-<defs><radialGradient id="k" cx=".82" cy=".45" r=".75"><stop stop-color="#17605a"/><stop offset=".5" stop-color="#0b2f31"/><stop offset="1" stop-color="#061719"/></radialGradient></defs>
-<rect width="800" height="255" rx="16" fill="url(#k)"/>
-<g fill="#061719" fill-opacity=".75" stroke="#62e6c0" stroke-opacity=".5"><rect x="20" y="20" width="248" height="100" rx="12"/><rect x="276" y="20" width="248" height="100" rx="12"/><rect x="532" y="20" width="248" height="100" rx="12"/><rect x="20" y="135" width="248" height="100" rx="12"/><rect x="276" y="135" width="248" height="100" rx="12"/><rect x="532" y="135" width="248" height="100" rx="12" stroke="#ffb65c"/></g>
-<text x="38" y="52" font-size="16" class="b" style="fill:#62e6c0">Done</text>
-<text x="38" y="80" font-size="19" class="b">Small Engine Mechanic</text>
-<text x="38" y="104" font-size="16" class="s">Level 1, CNRS</text>
-<text x="294" y="52" font-size="16" class="b" style="fill:#62e6c0">Done</text>
-<text x="294" y="80" font-size="19" class="b">Small Engine Mechanic</text>
-<text x="294" y="104" font-size="16" class="s">Level 2, CNRS</text>
-<text x="550" y="52" font-size="16" class="b" style="fill:#62e6c0">Done</text>
-<text x="550" y="80" font-size="19" class="b">Advanced ICT</text>
-<text x="550" y="104" font-size="16" class="s">CNRS</text>
-<text x="38" y="167" font-size="16" class="b" style="fill:#62e6c0">Done</text>
-<text x="38" y="195" font-size="19" class="b">CHW Training</text>
-<text x="38" y="219" font-size="16" class="s">CNRS</text>
-<text x="294" y="167" font-size="16" class="b" style="fill:#62e6c0">Done</text>
-<text x="294" y="195" font-size="19" class="b">LIT Training</text>
-<text x="294" y="219" font-size="16" class="s">BRAC University</text>
-<text x="550" y="167" font-size="16" class="b" style="fill:#ffb65c">Learning now</text>
-<text x="550" y="195" font-size="19" class="b">Spoken English</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="Training lanterns: Small Engine Mechanic Level 1 and 2, Advanced ICT, CHW Training, LIT Training, and Spoken English now">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#3a1d2c;font-size:18px;font-weight:700;text-anchor:middle}.n{font-weight:400;font-size:16px}@keyframes t{50%{opacity:.55}}.t{animation:t 4s infinite}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="k" x2="0" y2="1"><stop stop-color="#070b2b"/><stop offset=".6" stop-color="#1c2a78"/><stop offset="1" stop-color="#5a3f9e"/></linearGradient><pattern id="p" width="190" height="130" patternUnits="userSpaceOnUse"><g fill="#fff"><circle cx="18" cy="22" r="1.3"/><circle cx="74" cy="64" r=".9"/><circle cx="121" cy="16" r="1.6"/><circle cx="160" cy="88" r="1"/><circle cx="45" cy="108" r="1.2"/><circle cx="102" cy="99" r=".8"/></g></pattern><radialGradient id="l"><stop stop-color="#ffb347" stop-opacity=".75"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient><g id="a"><circle cy="88" r="120" fill="url(#l)" class="t"/><path stroke="#c9d4ff" stroke-width="3" d="M0-4v28"/><path d="M-54 36h108q26 54 0 108h-108q-26-54 0-108z"/><path fill="#ff7a59" d="M-34 24h68v14h-68zM-34 142h68v14h-68zM-3 156h6v26h-6z"/></g><clipPath id="c"><rect width="1000" height="300" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)" fill="#ffd98a">
+<path fill="url(#k)" d="M0 0h1000v300H0z"/><path class="t" fill="url(#p)" d="M0 0h1000v300H0z"/>
+<path d="M0 30Q500 180 1000 30" fill="none" stroke="#c9d4ff" stroke-width="3"/>
+<g transform="translate(90 62)"><use href="#a"/><text y="74">Small Engine</text><text y="98">Level 1</text><text y="124" class="n">CNRS</text></g>
+<g transform="translate(254 92)"><use href="#a"/><text y="74">Small Engine</text><text y="98">Level 2</text><text y="124" class="n">CNRS</text></g>
+<g transform="translate(418 106)"><use href="#a"/><text y="74">Advanced</text><text y="98">ICT</text><text y="124" class="n">CNRS</text></g>
+<g transform="translate(582 106)"><use href="#a"/><text y="74">CHW</text><text y="98">Training</text><text y="124" class="n">CNRS</text></g>
+<g transform="translate(746 92)"><use href="#a"/><text y="74">LIT</text><text y="98">Training</text><text y="124" class="n">BRAC Univ.</text></g>
+<g transform="translate(910 62)"><use href="#a" fill="#6ee7ff"/><text y="74">Spoken</text><text y="98">English</text><text y="124" class="n">now</text></g>
+</g>
 </svg>
