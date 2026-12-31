@@ -35,7 +35,7 @@ I learn something new every day and work hard to become a better developer.
 
 ## My training
 
-<p align="center"><img src="training.svg" width="100%" alt="Six lanterns with my training. The same list is in the text below."></p>
+<p align="center"><img src="training.svg" width="100%" alt="Six flags on a hill path with my training. The same list is in the text below."></p>
 
 <details>
 <summary>Read my training as text</summary>
