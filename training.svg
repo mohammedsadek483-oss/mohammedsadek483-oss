@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 255" role="img" aria-label="My training. The same list is in the table below.">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff}.b{font-weight:700}.s{fill:#cfe4df}</style>
+<defs><radialGradient id="k" cx=".82" cy=".45" r=".75"><stop stop-color="#17605a"/><stop offset=".5" stop-color="#0b2f31"/><stop offset="1" stop-color="#061719"/></radialGradient></defs>
+<rect width="800" height="255" rx="16" fill="url(#k)"/>
+<g fill="#061719" fill-opacity=".75" stroke="#62e6c0" stroke-opacity=".5"><rect x="20" y="20" width="248" height="100" rx="12"/><rect x="276" y="20" width="248" height="100" rx="12"/><rect x="532" y="20" width="248" height="100" rx="12"/><rect x="20" y="135" width="248" height="100" rx="12"/><rect x="276" y="135" width="248" height="100" rx="12"/><rect x="532" y="135" width="248" height="100" rx="12" stroke="#ffb65c"/></g>
+<text x="38" y="52" font-size="16" class="b" style="fill:#62e6c0">Done</text>
+<text x="38" y="80" font-size="19" class="b">Small Engine Mechanic</text>
+<text x="38" y="104" font-size="16" class="s">Level 1, CNRS</text>
+<text x="294" y="52" font-size="16" class="b" style="fill:#62e6c0">Done</text>
+<text x="294" y="80" font-size="19" class="b">Small Engine Mechanic</text>
+<text x="294" y="104" font-size="16" class="s">Level 2, CNRS</text>
+<text x="550" y="52" font-size="16" class="b" style="fill:#62e6c0">Done</text>
+<text x="550" y="80" font-size="19" class="b">Advanced ICT</text>
+<text x="550" y="104" font-size="16" class="s">CNRS</text>
+<text x="38" y="167" font-size="16" class="b" style="fill:#62e6c0">Done</text>
+<text x="38" y="195" font-size="19" class="b">CHW Training</text>
+<text x="38" y="219" font-size="16" class="s">CNRS</text>
+<text x="294" y="167" font-size="16" class="b" style="fill:#62e6c0">Done</text>
+<text x="294" y="195" font-size="19" class="b">LIT Training</text>
+<text x="294" y="219" font-size="16" class="s">BRAC University</text>
+<text x="550" y="167" font-size="16" class="b" style="fill:#ffb65c">Learning now</text>
+<text x="550" y="195" font-size="19" class="b">Spoken English</text>
+</svg>
