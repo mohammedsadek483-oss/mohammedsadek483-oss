@@ -5,91 +5,103 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mohammed Sadek, Junior Web Developer</title>
 <meta name="description" content="Portfolio of Mohammed Sadek, a Junior Web Developer from Teknaf, Cox's Bazar, Bangladesh.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap">
 <style>
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;color-scheme:dark;background:#061719;color:#fff;font:17px/1.6 Inter,sans-serif}
-h1,h2,h3{font-family:Poppins,sans-serif;margin:0;line-height:1.15}
-h1{font-size:clamp(42px,7vw,68px)}
-h2{font-size:clamp(28px,5vw,40px);margin-bottom:28px}
-h3{font-size:19px}
-p{margin:0;color:#cfe4df}
-ul{list-style:none;margin:0;padding:0}
+body{margin:0;background:#fff;color:#0c1b3a;font:18px/1.55 Outfit,sans-serif;color-scheme:light;overflow-x:hidden}
+h1,h2,h3,p,ul{margin:0;padding:0;list-style:none;line-height:1.1}
+p{line-height:1.55}
+h1{font-size:clamp(44px,8vw,92px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(34px,5vw,56px);font-weight:800;margin-bottom:32px}
+h3{font-size:24px;font-weight:800}
 a{color:inherit}
-a:focus-visible{outline:3px solid #ffb65c;outline-offset:3px}
+a:focus-visible{outline:4px solid #0c1b3a;outline-offset:3px}
 .w{max-width:1160px;margin:auto;padding:0 20px}
-section{padding:56px 0}
-nav{display:flex;flex-wrap:wrap;gap:0 20px;padding:10px 0}
-nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
-header{background:radial-gradient(circle at 80% 45%,#17605a,#0b2f31 45%,#061719 85%)}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:32px 0 64px}
-.hero p{font-size:19px;margin:20px 0 28px}
-.hero svg{width:100%;height:auto}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:#ffb65c;color:#1c1206;font-weight:600;text-decoration:none;margin:0 10px 10px 0}
-.line{background:none;color:#fff;border:2px solid #62e6c0}
-.t{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-.t li{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#0c2a2c;border-radius:18px;padding:22px}
-.t b{color:#62e6c0;white-space:nowrap}#services .t,#projects .t{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
-.t .now b{color:#ffb65c}
-#journey{background:#0b3436}
-#journey li{display:block;background:#061719}
-#work{background:#ffb65c;color:#1c1206}
-#work h2{margin-bottom:12px}
-#work p{color:#3a2609;margin-bottom:24px}
-#work .btn{background:#061719;color:#fff}
-footer{padding:24px 0}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding:16px 0 40px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+section{padding:80px 0}
+header{background:#1463ff;color:#fff;position:relative;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:0 22px;padding:12px 0}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+nav b{margin-right:auto;font-size:22px;display:inline-flex;align-items:center}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:end}
+.hero>div:first-child{padding:40px 0 130px}
+.hero p{font-size:21px;margin:22px 0 30px;max-width:30em}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:14px;background:#ffcf33;color:#0c1b3a;font-weight:800;text-decoration:none;margin:0 10px 10px 0;box-shadow:0 5px 0 #0c1b3a;transition:transform .15s}
+.btn:hover{transform:translateY(-3px)}
+.alt{background:#fff}
+.me{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto 110px}
+.me:before{content:"";position:absolute;inset:-7%;border-radius:50%;background:#ffcf33}
+.me img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:50%;border:10px solid #fff;display:block}
+.me span{position:absolute;padding:10px 18px;border-radius:12px;font-weight:800;color:#0c1b3a;background:#ff7a5c;animation:f 4s ease-in-out infinite}
+.me span:nth-of-type(1){top:8%;left:-6%}
+.me span:nth-of-type(2){top:46%;right:-5%;background:#0c1b3a;color:#fff;animation-delay:-1.3s}
+.me span:nth-of-type(3){bottom:6%;left:4%;background:#fff;animation-delay:-2.6s}
+@keyframes f{50%{transform:translateY(-10px)}}
+.wave{position:absolute;left:0;bottom:-1px;width:100%;height:80px;display:block}
+.g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.g li{border-radius:24px;padding:28px 24px;min-height:210px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.g svg{width:52px;height:52px;fill:none;stroke:currentColor;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.y{background:#ffcf33}.r{background:#ff7a5c}.b{background:#1463ff;color:#fff}.n{background:#0c1b3a;color:#fff}
+#projects{background:#ffcf33}
+.p{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.p li{background:#fff;border-radius:24px;overflow:hidden}
+.p svg{display:block;width:100%;height:auto}
+.p div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:22px 24px}
+.p i{font-style:normal;font-weight:600;white-space:nowrap;padding:5px 14px;border-radius:99px;background:#d9f5e8;color:#075c3e}
+.p .z{background:#ffe3dc;color:#8f2410}
+#skills{padding-bottom:0}
+.k{display:flex;flex-wrap:wrap;gap:14px}
+.k li{padding:14px 24px;border-radius:14px;font-size:22px;font-weight:800;border:3px solid #0c1b3a;box-shadow:0 5px 0 #0c1b3a}
+.l li{display:grid;grid-template-columns:1fr 1fr auto;gap:16px;align-items:center;padding:20px 0;border-top:3px solid #0c1b3a}
+.l li:last-child{border-bottom:3px solid #0c1b3a}
+.l b{color:#0a7a52}.l .now b{color:#c73a1d}
+#goal{background:#0c1b3a;color:#fff}
+#goal p{font-size:clamp(24px,3.6vw,40px);line-height:1.3;font-weight:600;max-width:24em}
+#goal em{font-style:normal;color:#ffcf33}
+#work{background:#ff7a5c}
+#work p{font-size:22px;margin-bottom:28px;overflow-wrap:anywhere}
+footer{padding:26px 0}
+@media(max-width:800px){section{padding:56px 0}.hero{grid-template-columns:1fr}.hero>div:first-child{padding:24px 0 20px}.me{max-width:290px}.l li{grid-template-columns:1fr auto}.l span{grid-row:2}nav b{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header><div class="w">
-<nav><a href="#services">Services</a><a href="#projects">Projects</a><a href="#training">Training</a><a href="#journey">Journey</a><a href="#work">Work with me</a></nav>
+<nav><b>Sadek</b><a href="#services">Services</a><a href="#projects">Projects</a><a href="#training">Training</a><a href="#work">Contact</a></nav>
 <div class="hero">
 <div>
-<h1>Mohammed Sadek</h1>
-<p>I am a Junior Web Developer from Teknaf, Cox's Bazar. I create clean, beautiful and responsive websites with HTML5, CSS3 and JavaScript.</p>
-<a class="btn" href="#work">Work with me</a><a class="btn line" href="#projects">See my projects</a>
+<h1>Hi, I'm Mohammed Sadek</h1>
+<p>I am a Junior Web Developer from Teknaf, Cox's Bazar. I love to create clean, beautiful and responsive websites.</p>
+<a class="btn" href="#work">Work with me</a><a class="btn alt" href="#projects">See my projects</a>
 </div>
-<svg viewBox="436 30 345 240" role="img" aria-label="A gear with a browser window inside">
-<g fill="none" stroke-width="3" stroke="#62e6c0"><path d="M560 95h-40l-24-24h-46M530 205l-28 32h-52M735 150h33"/><path d="M700 80l24-28h44M700 220l24 28h44" stroke="#ffb65c"/></g>
-<g fill="#061719" stroke-width="3" stroke="#62e6c0"><circle cx="446" cy="71" r="5"/><circle cx="446" cy="237" r="5"/><circle cx="771" cy="150" r="5"/><circle cx="771" cy="52" r="5" stroke="#ffb65c"/><circle cx="771" cy="248" r="5" stroke="#ffb65c"/></g>
-<circle cx="635" cy="150" r="98" fill="none" stroke="#62e6c0" stroke-width="20" stroke-dasharray="25.66 25.66"/><circle cx="635" cy="150" r="88" fill="#0b3335" stroke="#62e6c0" stroke-width="7"/>
-<rect x="581" y="110" width="108" height="80" rx="8" fill="#061719" stroke="#ffb65c" stroke-width="4"/><path d="M581 130h108" stroke="#ffb65c" stroke-width="3"/><path d="M618 145l-14 14 14 14M652 145l14 14-14 14M640 141l-10 36" fill="none" stroke="#62e6c0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-</div>
-</div></header>
-<main><section id="skills"><div class="w"><h2>My skills</h2><ul class="t"><li><div><b>Languages</b><h3>HTML5, CSS3, JavaScript</h3></div></li><li><div><b>Tools</b><h3>Git, GitHub, VS Code, Chrome DevTools</h3></div></li><li class="now"><div><b>Learning now</b><h3>React.js and modern design</h3></div></li></ul></div></section>
-<section id="services"><div class="w"><h2>What I do</h2><ul class="t">
-<li><div><h3>Responsive websites</h3><p>Good on phone and computer</p></div></li>
-<li><div><h3>Landing pages</h3><p>One clear page for one goal</p></div></li>
-<li><div><h3>Portfolio websites</h3><p>Show your work online</p></div></li>
-<li><div><h3>Bug fixing</h3><p>Repair and customize websites</p></div></li>
+<div class="me"><img src="https://avatars.githubusercontent.com/u/340905746?v=4" width="460" height="460" alt="Mohammed Sadek"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+</div></div>
+<svg class="wave" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#6ea1ff" d="M0 34q150-44 300 0t300 0 300 0 300 0v46H0z"/><path fill="#fff" d="M0 56q150-40 300 0t300 0 300 0 300 0v24H0z"/></svg>
+</header>
+<main>
+<section id="skills"><div class="w"><h2>My skills</h2><ul class="k"><li class="r">HTML5</li><li class="b">CSS3</li><li class="y">JavaScript</li><li>Git</li><li>GitHub</li><li>VS Code</li><li>Chrome DevTools</li><li class="n">React.js, learning now</li></ul></div></section>
+<section id="services"><div class="w"><h2>What I can do for you</h2><ul class="g">
+<li class="b"><svg viewBox="0 0 48 48"><path d="M4 8h30v22H4zM12 38h14M19 30v8M34 18h10v22H32v-6"/></svg><div><h3>Responsive websites</h3><p>Good on phone and computer</p></div></li>
+<li class="y"><svg viewBox="0 0 48 48"><path d="M5 6h38v36H5zM5 15h38M15 24h18M19 32h10"/></svg><div><h3>Landing pages</h3><p>One clear page for one goal</p></div></li>
+<li class="r"><svg viewBox="0 0 48 48"><path d="M24 6a9 9 0 1 0 .1 0M6 43c3-20 33-20 36 0"/></svg><div><h3>Portfolio websites</h3><p>Show your work online</p></div></li>
+<li class="n"><svg viewBox="0 0 48 48"><path d="M16 12L4 24l12 12M32 12l12 12-12 12M28 7l-8 34"/></svg><div><h3>Bug fixing</h3><p>Repair and customize websites</p></div></li>
 </ul></div></section>
-<section id="projects"><div class="w"><h2>My projects</h2><ul class="t">
-<li><h3>Personal Portfolio</h3><b>Done</b></li>
-<li><h3>Modern Landing Page</h3><b>Done</b></li>
-<li class="now"><h3>E-commerce Website</h3><b>Coming soon</b></li>
-<li class="now"><h3>Full-Stack Project</h3><b>Learning</b></li>
+<section id="projects"><div class="w"><h2>My projects</h2><ul class="p">
+<li><svg viewBox="0 0 420 200" aria-hidden="true"><path fill="#1463ff" d="M0 0h420v200H0z"/><circle cx="300" cy="105" r="66" fill="#ffcf33"/><circle cx="300" cy="86" r="24" fill="#0c1b3a"/><path fill="#0c1b3a" d="M253 151q6-40 47-40t47 40a66 66 0 0 1-94 0z"/><path stroke="#fff" stroke-width="14" stroke-linecap="round" d="M44 66h140M44 98h100"/><rect x="38" y="126" width="96" height="34" rx="10" fill="#ff7a5c"/></svg><div><h3>Personal Portfolio</h3><i>Done</i></div></li>
+<li><svg viewBox="0 0 420 200" aria-hidden="true"><path fill="#ff5a3c" d="M0 0h420v200H0z"/><path stroke="#fff" stroke-width="14" stroke-linecap="round" d="M110 48h200M150 78h120"/><g fill="#ffcf33"><rect x="36" y="112" width="104" height="60" rx="12"/><rect x="158" y="112" width="104" height="60" rx="12"/><rect x="280" y="112" width="104" height="60" rx="12"/></g></svg><div><h3>Modern Landing Page</h3><i>Done</i></div></li>
+<li><svg viewBox="0 0 420 200" aria-hidden="true"><path fill="#0b9e6b" d="M0 0h420v200H0z"/><path fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" d="M134 46h26l24 82h84l22-60H170"/><circle cx="196" cy="156" r="11" fill="#ffcf33"/><circle cx="256" cy="156" r="11" fill="#ffcf33"/></svg><div><h3>E-commerce Website</h3><i class="z">Coming soon</i></div></li>
+<li><svg viewBox="0 0 420 200" aria-hidden="true"><path fill="#0c1b3a" d="M0 0h420v200H0z"/><rect x="66" y="56" width="96" height="88" rx="16" fill="#1463ff"/><path fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M104 84l-16 16 16 16M124 84l16 16-16 16"/><path stroke="#ffcf33" stroke-width="7" stroke-dasharray="4 16" stroke-linecap="round" d="M182 100h70"/><g fill="#ff7a5c"><ellipse cx="310" cy="62" rx="44" ry="14"/><path d="M266 72q44 22 88 0v26q-44 22-88 0zM266 110q44 22 88 0v26q-44 22-88 0z"/></g></svg><div><h3>Full-Stack Project</h3><i class="z">Learning</i></div></li>
 </ul></div></section>
-<section id="training"><div class="w"><h2>My training</h2><ul class="t">
-<li><div><h3>Small Engine Mechanic</h3><p>Level 1, CNRS</p></div><b>Done</b></li>
-<li><div><h3>Small Engine Mechanic</h3><p>Level 2, CNRS</p></div><b>Done</b></li>
-<li><div><h3>Advanced ICT</h3><p>CNRS</p></div><b>Done</b></li>
-<li><div><h3>CHW Training</h3><p>CNRS</p></div><b>Done</b></li>
-<li><div><h3>LIT Training</h3><p>BRAC University</p></div><b>Done</b></li>
-<li class="now"><div><h3>Spoken English</h3><p>Course in progress</p></div><b>Now</b></li>
+<section id="training"><div class="w"><h2>My training</h2><ul class="l">
+<li><h3>Small Engine Mechanic, Level 1</h3><span>CNRS</span><b>Done</b></li>
+<li><h3>Small Engine Mechanic, Level 2</h3><span>CNRS</span><b>Done</b></li>
+<li><h3>Advanced ICT</h3><span>CNRS</span><b>Done</b></li>
+<li><h3>CHW Training</h3><span>CNRS</span><b>Done</b></li>
+<li><h3>LIT Training</h3><span>BRAC University</span><b>Done</b></li>
+<li class="now"><h3>Spoken English</h3><span>Course in progress</span><b>Now</b></li>
 </ul></div></section>
-<section id="journey"><div class="w"><h2>My journey</h2><ul class="t">
-<li><b>Done</b><h3>Trained</h3><p>Small engines, Advanced ICT, CHW and LIT, plus my first websites</p></li>
-<li><b>Now</b><h3>Growing</h3><p>React.js, modern design, Spoken English and lab class at CNRS</p></li>
-<li class="now"><b>Next</b><h3>Full-stack developer</h3><p>My goal is to be Top Rated on Upwork</p></li>
-</ul></div></section>
-<section id="work"><div class="w"><h2>Available for work</h2>
-<p>Do you have a website idea or a job for me? Write to me at mohammedsadek483@gmail.com.</p>
-<a class="btn" href="mailto:mohammedsadek483@gmail.com">Email me</a><a class="btn" href="https://github.com/mohammedsadek483-oss">My GitHub</a>
-</div></section>
+<section id="goal"><div class="w"><h2>Where I am going</h2><p>Today I am learning <em>React.js</em> and modern design. My goal is to become a <em>Full-Stack Developer</em> and <em>Top Rated on Upwork</em>.</p></div></section>
+<section id="work"><div class="w"><h2>Do you have a job for me?</h2><p>I am available for work. Write to me at mohammedsadek483@gmail.com</p><a class="btn" href="mailto:mohammedsadek483@gmail.com">Email me</a><a class="btn alt" href="https://github.com/mohammedsadek483-oss">My GitHub</a></div></section>
 </main>
 <footer><div class="w"><p>Mohammed Sadek, 2026</p></div></footer>
 </body>
