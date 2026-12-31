@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" role="img" aria-label="My journey. Done: training and first projects. Now: React.js and Spoken English. Next: full-stack developer.">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle}.b{font-weight:700}.s{fill:#cfe4df;font-size:17px}</style>
+<defs><radialGradient id="k" cx=".82" cy=".45" r=".75"><stop stop-color="#17605a"/><stop offset=".5" stop-color="#0b2f31"/><stop offset="1" stop-color="#061719"/></radialGradient></defs>
+<rect width="800" height="240" rx="16" fill="url(#k)"/>
+<path d="M140 68h520" stroke="#62e6c0" stroke-width="3" opacity=".5"/>
+<circle cx="140" cy="68" r="38" fill="#061719" stroke="#62e6c0" stroke-width="3"/>
+<path transform="translate(119 48)" d="M8 22l9 9 17-20" fill="none" stroke="#62e6c0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="140" y="134" font-size="15" class="b" style="fill:#62e6c0" letter-spacing="3">DONE</text>
+<text x="140" y="164" font-size="26" class="b">Trained</text>
+<text x="140" y="192" class="s">Mechanic, ICT, CHW, LIT</text>
+<text x="140" y="216" class="s">Portfolio and landing page</text>
+<circle cx="400" cy="68" r="38" fill="#061719" stroke="#8fd3ff" stroke-width="3"/>
+<path transform="translate(379 48)" d="M14 9L3 20l11 11M28 9l11 11-11 11" fill="none" stroke="#8fd3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="134" font-size="15" class="b" style="fill:#8fd3ff" letter-spacing="3">NOW</text>
+<text x="400" y="164" font-size="26" class="b">Growing</text>
+<text x="400" y="192" class="s">React.js and modern design</text>
+<text x="400" y="216" class="s">Spoken English, CNRS lab</text>
+<circle cx="660" cy="68" r="38" fill="#061719" stroke="#ffb65c" stroke-width="3"/>
+<path transform="translate(639 48)" d="M5 35L21 5l16 30-16-8z" fill="none" stroke="#ffb65c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="660" y="134" font-size="15" class="b" style="fill:#ffb65c" letter-spacing="3">NEXT</text>
+<text x="660" y="164" font-size="26" class="b">Full-stack</text>
+<text x="660" y="192" class="s">Full-stack developer</text>
+<text x="660" y="216" class="s">Top Rated on Upwork</text>
+</svg>
