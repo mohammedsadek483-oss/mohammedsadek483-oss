@@ -4,105 +4,147 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mohammed Sadek, Junior Web Developer</title>
-<meta name="description" content="Portfolio of Mohammed Sadek, a Junior Web Developer from Teknaf, Cox's Bazar, Bangladesh.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap">
+<meta name="description" content="Mohammed Sadek learned engines first. Now he builds websites. Junior Web Developer from Teknaf, Cox's Bazar.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Hanken+Grotesk:wght@400;600&display=swap">
 <style>
-*{box-sizing:border-box;min-width:0}
+:root{--red:#f0281c;--ink:#41060b;--pink:#ffbdd3;--steel:#cdd8dd;--d:Anybody,Impact,sans-serif}
+*{box-sizing:border-box;min-width:0;margin:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:#0c1b3a;font:18px/1.55 Outfit,sans-serif;color-scheme:light;overflow-x:hidden}
-h1,h2,h3,p,ul{margin:0;padding:0;list-style:none;line-height:1.1}
-p{line-height:1.55}
-h1{font-size:clamp(44px,8vw,92px);font-weight:800;letter-spacing:-.02em}
-h2{font-size:clamp(34px,5vw,56px);font-weight:800;margin-bottom:32px}
-h3{font-size:24px;font-weight:800}
+body{background:var(--red);color:var(--ink);font:19px/1.55 "Hanken Grotesk",sans-serif;color-scheme:light;overflow-x:hidden}
+h1,h2,h3{font-family:var(--d);font-weight:850;line-height:1;font-stretch:115%;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(38px,6.4vw,92px)}
 a{color:inherit}
-a:focus-visible{outline:4px solid #0c1b3a;outline-offset:3px}
-.w{max-width:1160px;margin:auto;padding:0 20px}
-section{padding:80px 0}
-header{background:#1463ff;color:#fff;position:relative;overflow:hidden}
-nav{display:flex;flex-wrap:wrap;gap:0 22px;padding:12px 0}
-nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
-nav b{margin-right:auto;font-size:22px;display:inline-flex;align-items:center}
-.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:end}
-.hero>div:first-child{padding:40px 0 130px}
-.hero p{font-size:21px;margin:22px 0 30px;max-width:30em}
-.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:14px;background:#ffcf33;color:#0c1b3a;font-weight:800;text-decoration:none;margin:0 10px 10px 0;box-shadow:0 5px 0 #0c1b3a;transition:transform .15s}
-.btn:hover{transform:translateY(-3px)}
-.alt{background:#fff}
-.me{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto 110px}
-.me:before{content:"";position:absolute;inset:-7%;border-radius:50%;background:#ffcf33}
-.me img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:50%;border:10px solid #fff;display:block}
-.me span{position:absolute;padding:10px 18px;border-radius:12px;font-weight:800;color:#0c1b3a;background:#ff7a5c;animation:f 4s ease-in-out infinite}
-.me span:nth-of-type(1){top:8%;left:-6%}
-.me span:nth-of-type(2){top:46%;right:-5%;background:#0c1b3a;color:#fff;animation-delay:-1.3s}
-.me span:nth-of-type(3){bottom:6%;left:4%;background:#fff;animation-delay:-2.6s}
-@keyframes f{50%{transform:translateY(-10px)}}
-.wave{position:absolute;left:0;bottom:-1px;width:100%;height:80px;display:block}
-.g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
-.g li{border-radius:24px;padding:28px 24px;min-height:210px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
-.g svg{width:52px;height:52px;fill:none;stroke:currentColor;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
-.y{background:#ffcf33}.r{background:#ff7a5c}.b{background:#1463ff;color:#fff}.n{background:#0c1b3a;color:#fff}
-#projects{background:#ffcf33}
-.p{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
-.p li{background:#fff;border-radius:24px;overflow:hidden}
-.p svg{display:block;width:100%;height:auto}
-.p div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:22px 24px}
-.p i{font-style:normal;font-weight:600;white-space:nowrap;padding:5px 14px;border-radius:99px;background:#d9f5e8;color:#075c3e}
-.p .z{background:#ffe3dc;color:#8f2410}
-#skills{padding-bottom:0}
-.k{display:flex;flex-wrap:wrap;gap:14px}
-.k li{padding:14px 24px;border-radius:14px;font-size:22px;font-weight:800;border:3px solid #0c1b3a;box-shadow:0 5px 0 #0c1b3a}
-.l li{display:grid;grid-template-columns:1fr 1fr auto;gap:16px;align-items:center;padding:20px 0;border-top:3px solid #0c1b3a}
-.l li:last-child{border-bottom:3px solid #0c1b3a}
-.l b{color:#0a7a52}.l .now b{color:#c73a1d}
-#goal{background:#0c1b3a;color:#fff}
-#goal p{font-size:clamp(24px,3.6vw,40px);line-height:1.3;font-weight:600;max-width:24em}
-#goal em{font-style:normal;color:#ffcf33}
-#work{background:#ff7a5c}
-#work p{font-size:22px;margin-bottom:28px;overflow-wrap:anywhere}
-footer{padding:26px 0}
-@media(max-width:800px){section{padding:56px 0}.hero{grid-template-columns:1fr}.hero>div:first-child{padding:24px 0 20px}.me{max-width:290px}.l li{grid-template-columns:1fr auto}.l span{grid-row:2}nav b{width:100%}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:4px solid var(--ink);outline-offset:4px}
+.w{max-width:1320px;margin:auto;padding:0 clamp(18px,4vw,56px)}
+section{padding:clamp(72px,10vw,150px) 0}
+.go{display:inline-flex;align-items:center;min-height:60px;padding:0 30px;border:0;background:var(--ink);color:#fff;font:800 20px/1 var(--d);text-decoration:none;cursor:pointer}
+.go:hover{background:#fff;color:var(--ink)}
+header{background:var(--red);color:#fff;overflow:hidden}
+nav{display:flex;gap:26px;padding:16px 0;font-weight:600}
+nav a{white-space:nowrap;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{text-decoration:underline}
+nav a:first-child{margin-right:auto}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px;padding:clamp(18px,2vw,34px) 0 0}
+h1{font-size:clamp(40px,4.5vw,74px);flex:1 1 620px}
+h1 span{display:block}
+.eng{display:block;width:100%;max-width:1320px;margin:10px auto 0}
+.eng text{font:900 150px/1 var(--d);font-stretch:100%;fill:var(--red);text-anchor:middle}
+.about{background:var(--pink);padding-bottom:0}
+.about .w{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(28px,6vw,96px);align-items:end}
+.about img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.35) brightness(1.18)}
+.txt{padding-bottom:clamp(48px,8vw,120px)}
+.txt h2{font-size:clamp(34px,4.6vw,66px)}
+.txt p{margin:22px 0 0;max-width:34em;font-size:21px}
+.bench{background:var(--steel)}
+.bench p{max-width:36em;margin:18px 0 34px}
+.ctl{display:flex;flex-wrap:wrap;gap:18px 34px;align-items:end;margin-bottom:22px}
+.ctl fieldset{border:0;padding:0;display:flex}
+.ctl label{cursor:pointer}
+.ctl fieldset input{position:absolute;opacity:0}
+.ctl fieldset span{display:flex;align-items:center;min-height:52px;padding:0 20px;background:#fff;font-weight:600}
+.ctl :checked+span{background:var(--ink);color:#fff}
+.ctl fieldset :focus-visible+span{outline:4px solid var(--red);outline-offset:3px}
+.sz{flex:1 1 260px;font-weight:600}
+.sz input{display:block;width:100%;height:44px;accent-color:var(--red);cursor:ew-resize}
+.stage{height:500px;background:#9fb0b8;overflow:hidden;display:flex;justify-content:center}
+.site{flex:none;transform-origin:50% 0;background:#fff;container-type:inline-size;overflow:hidden;color:#0b3b2e}
+.site>div{padding:26px;display:grid;gap:22px}
+.site b{font:800 24px/1.1 var(--d)}
+.big{font:850 40px/1.02 var(--d)}
+.bar{display:flex;justify-content:space-between;align-items:center}
+.bar i{width:34px;height:4px;background:currentColor;box-shadow:0 10px currentColor}
+.hero2{display:grid;gap:20px;align-items:center}
+.pic{height:190px;background:#ffc531;display:grid;place-items:center}
+.pic svg{height:80%}
+.buy{margin-top:16px;display:inline-block;background:#0b8f5a;color:#fff;padding:12px 22px;font-weight:600}
+.trio{display:grid;gap:12px}
+.trio div{padding:18px;background:#dff3ea;font-weight:600}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal div{height:120px}
+@container(min-width:620px){.hero2{grid-template-columns:1.1fr 1fr}.pic{height:270px}.big{font-size:58px}.trio{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(3,1fr)}.gal div{height:150px}.bar i{display:none}}
+.pf{display:none!important}.port .pf{display:grid!important}.port .lp{display:none!important}
+.site *{transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.bad .big{transform:rotate(-7deg) translate(26px,34px)}.bad .buy{transform:rotate(14deg) translateX(150px)}.bad .pic{transform:rotate(9deg) scale(.8) translateY(40px)}.bad .trio div:nth-child(2){transform:rotate(-12deg) translateY(-24px)}.bad .gal div:nth-child(odd){transform:rotate(11deg) scale(.7)}.bad .bar{transform:skewX(24deg) translateX(40px)}
+.say{min-height:1.6em;margin:16px 0 0!important;font-weight:600}
+.work{background:#fff}
+.work ul,.learn ul{list-style:none;padding:0}
+.work li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 30px;padding:26px 0;border-bottom:4px solid var(--ink);font:850 clamp(29px,5.2vw,76px)/1 var(--d);font-stretch:75%;transition:font-stretch .35s,color .2s}
+.work li:hover{font-stretch:120%;color:var(--red)}
+.work small{font:600 19px/1.4 "Hanken Grotesk",sans-serif}
+.work h2,.learn h2{margin-bottom:44px}
+.learn{background:var(--pink)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.cols h3{font-size:28px;padding-bottom:16px;border-bottom:4px solid var(--ink)}
+.cols li{padding:14px 0;font-size:21px}
+.end{background:var(--red);color:#fff}
+.end h2{font-size:clamp(46px,9.4vw,150px)}
+.end p{font-size:22px;margin:26px 0 34px;max-width:32em;overflow-wrap:anywhere}
+.end .go+.go{background:#fff;color:var(--ink)}
+.end .go{margin:0 12px 12px 0}
+@media(max-width:800px){nav a:nth-child(2){display:none}.work li{display:block}.work small{display:block;margin-top:8px}.about .w,.cols{grid-template-columns:1fr}.about img{order:2;width:min(100%,460px);margin:auto}.txt{padding-bottom:0}.stage{height:430px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 <header><div class="w">
-<nav><b>Sadek</b><a href="#services">Services</a><a href="#projects">Projects</a><a href="#training">Training</a><a href="#work">Contact</a></nav>
-<div class="hero">
-<div>
-<h1>Hi, I'm Mohammed Sadek</h1>
-<p>I am a Junior Web Developer from Teknaf, Cox's Bazar. I love to create clean, beautiful and responsive websites.</p>
-<a class="btn" href="#work">Work with me</a><a class="btn alt" href="#projects">See my projects</a>
+<nav><a href="#about">Mohammed Sadek</a><a href="#test">Test my work</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<div class="top"><h1><span>I learned engines first.</span><span>Now I build websites.</span></h1><button class="go" id="run" type="button">Stop the engine</button></div>
 </div>
-<div class="me"><img src="https://avatars.githubusercontent.com/u/340905746?v=4" width="460" height="460" alt="Mohammed Sadek"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
-</div></div>
-<svg class="wave" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#6ea1ff" d="M0 34q150-44 300 0t300 0 300 0 300 0v46H0z"/><path fill="#fff" d="M0 56q150-40 300 0t300 0 300 0 300 0v24H0z"/></svg>
+<svg class="eng" id="eng" viewBox="0 0 1000 560" role="img" aria-label="An engine with five pistons. The pistons spell Sadek."></svg>
 </header>
 <main>
-<section id="skills"><div class="w"><h2>My skills</h2><ul class="k"><li class="r">HTML5</li><li class="b">CSS3</li><li class="y">JavaScript</li><li>Git</li><li>GitHub</li><li>VS Code</li><li>Chrome DevTools</li><li class="n">React.js, learning now</li></ul></div></section>
-<section id="services"><div class="w"><h2>What I can do for you</h2><ul class="g">
-<li class="b"><svg viewBox="0 0 48 48"><path d="M4 8h30v22H4zM12 38h14M19 30v8M34 18h10v22H32v-6"/></svg><div><h3>Responsive websites</h3><p>Good on phone and computer</p></div></li>
-<li class="y"><svg viewBox="0 0 48 48"><path d="M5 6h38v36H5zM5 15h38M15 24h18M19 32h10"/></svg><div><h3>Landing pages</h3><p>One clear page for one goal</p></div></li>
-<li class="r"><svg viewBox="0 0 48 48"><path d="M24 6a9 9 0 1 0 .1 0M6 43c3-20 33-20 36 0"/></svg><div><h3>Portfolio websites</h3><p>Show your work online</p></div></li>
-<li class="n"><svg viewBox="0 0 48 48"><path d="M16 12L4 24l12 12M32 12l12 12-12 12M28 7l-8 34"/></svg><div><h3>Bug fixing</h3><p>Repair and customize websites</p></div></li>
-</ul></div></section>
-<section id="projects"><div class="w"><h2>My projects</h2><ul class="p">
-<li><svg viewBox="0 0 420 200" aria-hidden="true"><path fill="#1463ff" d="M0 0h420v200H0z"/><circle cx="300" cy="105" r="66" fill="#ffcf33"/><circle cx="300" cy="86" r="24" fill="#0c1b3a"/><path fill="#0c1b3a" d="M253 151q6-40 47-40t47 40a66 66 0 0 1-94 0z"/><path stroke="#fff" stroke-width="14" stroke-linecap="round" d="M44 66h140M44 98h100"/><rect x="38" y="126" width="96" height="34" rx="10" fill="#ff7a5c"/></svg><div><h3>Personal Portfolio</h3><i>Done</i></div></li>
-<li><svg viewBox="0 0 420 200" aria-hidden="true"><path fill="#ff5a3c" d="M0 0h420v200H0z"/><path stroke="#fff" stroke-width="14" stroke-linecap="round" d="M110 48h200M150 78h120"/><g fill="#ffcf33"><rect x="36" y="112" width="104" height="60" rx="12"/><rect x="158" y="112" width="104" height="60" rx="12"/><rect x="280" y="112" width="104" height="60" rx="12"/></g></svg><div><h3>Modern Landing Page</h3><i>Done</i></div></li>
-<li><svg viewBox="0 0 420 200" aria-hidden="true"><path fill="#0b9e6b" d="M0 0h420v200H0z"/><path fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" d="M134 46h26l24 82h84l22-60H170"/><circle cx="196" cy="156" r="11" fill="#ffcf33"/><circle cx="256" cy="156" r="11" fill="#ffcf33"/></svg><div><h3>E-commerce Website</h3><i class="z">Coming soon</i></div></li>
-<li><svg viewBox="0 0 420 200" aria-hidden="true"><path fill="#0c1b3a" d="M0 0h420v200H0z"/><rect x="66" y="56" width="96" height="88" rx="16" fill="#1463ff"/><path fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M104 84l-16 16 16 16M124 84l16 16-16 16"/><path stroke="#ffcf33" stroke-width="7" stroke-dasharray="4 16" stroke-linecap="round" d="M182 100h70"/><g fill="#ff7a5c"><ellipse cx="310" cy="62" rx="44" ry="14"/><path d="M266 72q44 22 88 0v26q-44 22-88 0zM266 110q44 22 88 0v26q-44 22-88 0z"/></g></svg><div><h3>Full-Stack Project</h3><i class="z">Learning</i></div></li>
-</ul></div></section>
-<section id="training"><div class="w"><h2>My training</h2><ul class="l">
-<li><h3>Small Engine Mechanic, Level 1</h3><span>CNRS</span><b>Done</b></li>
-<li><h3>Small Engine Mechanic, Level 2</h3><span>CNRS</span><b>Done</b></li>
-<li><h3>Advanced ICT</h3><span>CNRS</span><b>Done</b></li>
-<li><h3>CHW Training</h3><span>CNRS</span><b>Done</b></li>
-<li><h3>LIT Training</h3><span>BRAC University</span><b>Done</b></li>
-<li class="now"><h3>Spoken English</h3><span>Course in progress</span><b>Now</b></li>
-</ul></div></section>
-<section id="goal"><div class="w"><h2>Where I am going</h2><p>Today I am learning <em>React.js</em> and modern design. My goal is to become a <em>Full-Stack Developer</em> and <em>Top Rated on Upwork</em>.</p></div></section>
-<section id="work"><div class="w"><h2>Do you have a job for me?</h2><p>I am available for work. Write to me at mohammedsadek483@gmail.com</p><a class="btn" href="mailto:mohammedsadek483@gmail.com">Email me</a><a class="btn alt" href="https://github.com/mohammedsadek483-oss">My GitHub</a></div></section>
+<section class="about" id="about"><div class="w">
+<img src="https://avatars.githubusercontent.com/u/340905746?v=4" width="460" height="460" alt="Mohammed Sadek in a suit and tie">
+<div class="txt"><h2>I am a Junior Web Developer from Teknaf, Cox's Bazar.</h2>
+<p>An engine works only when every small part is right. I make websites the same way: clean, beautiful and good on every screen.</p>
+<p>I work with HTML5, CSS3, JavaScript, Git, GitHub, VS Code and Chrome DevTools. I am learning React.js now.</p></div>
+</div></section>
+<section class="bench" id="test"><div class="w">
+<h2>Test my work here</h2>
+<p>Choose a page, change the screen size, then break it. I make landing pages and portfolios, I make them fit every screen, and I fix bugs.</p>
+<div class="ctl">
+<fieldset aria-label="Page"><label><input type="radio" name="p" value="" checked><span>Landing page</span></label><label><input type="radio" name="p" value="port"><span>Portfolio</span></label></fieldset>
+<label class="sz"><span id="sl">Computer screen</span><input id="size" type="range" min="330" max="1000" value="1000"></label>
+<button class="go" id="bug" type="button">Break it</button>
+</div>
+<div class="stage" id="stage"><div class="site" id="site"><div>
+<div class="bar"><b class="lp">Tea Corner</b><b class="pf">Photo Diary</b><i></i></div>
+<div class="hero2 lp"><div><div class="big">Hot tea in ten minutes</div><span class="buy">Order tea</span></div><div class="pic"><svg viewBox="0 0 120 100" aria-hidden="true"><path fill="#fff" d="M20 38h66v24q0 28-33 28T20 62z"/><path fill="none" stroke="#fff" stroke-width="9" d="M84 46q24-2 20 14-4 14-24 12"/><path fill="none" stroke="#0b3b2e" stroke-width="5" stroke-linecap="round" d="M40 28q-7-8 0-15M54 28q-7-8 0-15M68 28q-7-8 0-15"/></svg></div></div>
+<div class="trio lp"><div>Milk tea</div><div>Lemon tea</div><div>Ginger tea</div></div>
+<div class="big pf">Pictures from my town</div>
+<div class="gal pf"><div style="background:#0b8f5a"></div><div style="background:#ffc531"></div><div style="background:#2a9ad6"></div><div style="background:#ff7d5c"></div><div style="background:#0b3b2e"></div><div style="background:#a7dcc6"></div></div>
+</div></div></div>
+<p class="say" id="say" role="status">This is an example page. It is working.</p>
+</div></section>
+<section class="work" id="projects"><div class="w"><h2>My projects</h2><ul>
+<li>Personal Portfolio <small>Done, you are on it</small></li><li>Modern Landing Page <small>Done</small></li><li>E-commerce Website <small>Coming soon</small></li><li>Full-Stack Project <small>Learning</small></li></ul></div></section>
+<section class="learn"><div class="w"><h2>What I have learned</h2><div class="cols">
+<div><h3>Engines</h3><ul><li>Small Engine Mechanic, Level 1, CNRS</li><li>Small Engine Mechanic, Level 2, CNRS</li></ul></div>
+<div><h3>Computer and community</h3><ul><li>Advanced ICT, CNRS</li><li>CHW Training, CNRS</li><li>LIT Training, BRAC University</li></ul></div>
+<div><h3>Learning now</h3><ul><li>Spoken English</li><li>React.js and modern design</li><li>Freelancing, to become Top Rated on Upwork</li></ul></div>
+</div></div></section>
+<section class="end" id="contact"><div class="w"><h2>Give me your website job</h2><p>I am ready to work. Write to mohammedsadek483@gmail.com and tell me what you need.</p><a class="go" href="mailto:mohammedsadek483@gmail.com">Email me</a><a class="go" href="https://github.com/mohammedsadek483-oss">See my GitHub</a></div></section>
 </main>
-<footer><div class="w"><p>Mohammed Sadek, 2026</p></div></footer>
+<script>
+const $=i=>document.getElementById(i),R=62,L=200,CY=450,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let s='<path d="M0 450H1000" stroke="#41060b" stroke-width="26"/>';
+[...'SADEK'].forEach((c,i)=>{const x=100+i*200;
+s+=`<path d="M${x-88} 330V40h176v290" fill="none" stroke="#41060b" stroke-width="14"/><g class="c"><circle cx="${x}" cy="450" r="96" fill="#41060b"/><path d="M${x-70} 450a70 70 0 0 0 140 0z" fill="#ffbdd3"/></g><path class="r" stroke="#cdd8dd" stroke-width="26" stroke-linecap="round"/><g class="p"><rect x="${x-78}" y="-128" width="156" height="164" fill="#fff"/><path d="M${x-78} -104h156M${x-78} 14h156" stroke="#41060b" stroke-width="6"/><text x="${x}" y="8" textLength="112" lengthAdjust="spacingAndGlyphs">${c}</text></g><circle class="q" r="15" fill="#f0281c"/>`});
+$('eng').innerHTML=s;
+const all=c=>[...$('eng').querySelectorAll(c)],[P,Q,C,D]=['.p','.r','.c','.q'].map(all);
+let a=.5,v=0,on=!still,last=scrollY,t0=0;
+function draw(){P.forEach((p,i)=>{const x=100+i*200,h=a+i*2*Math.PI*2/5,px=x+R*Math.sin(h),py=CY-R*Math.cos(h),y=py-Math.sqrt(L*L-(px-x)**2);
+p.setAttribute('transform',`translate(0 ${y})`);Q[i].setAttribute('d',`M${x} ${y+10}L${px} ${py}`);D[i].setAttribute('cx',px);D[i].setAttribute('cy',py);C[i].setAttribute('transform',`rotate(${h*57.2958} ${x} ${CY})`)})}
+function tick(t){const dt=Math.min(.05,(t-t0)/1e3);t0=t;if(!still)v+=Math.min(9,Math.abs(scrollY-last)*.05);last=scrollY;v*=.94;const sp=(on?2.2:0)+v;if(sp>.02&&scrollY<innerHeight*1.6){a+=sp*dt;draw()}requestAnimationFrame(tick)}
+draw();requestAnimationFrame(tick);
+const lab=()=>$('run').textContent=on?'Stop the engine':'Start the engine';lab();
+$('run').onclick=()=>{on=!on;if(on)v=8;lab()};
+const site=$('site'),stage=$('stage'),size=$('size');
+function fit(){const w=+size.value,k=Math.min(1,stage.clientWidth/w);site.style.width=w+'px';site.style.height=stage.clientHeight/k+'px';site.style.transform=`scale(${k})`;stage.style.justifyContent=k<1?'flex-start':'center';site.style.transformOrigin=k<1?'0 0':'50% 0';$('sl').textContent=w<520?'Phone screen':w<800?'Tablet screen':'Computer screen'}
+if(innerWidth<700)size.value=360;size.oninput=fit;addEventListener('resize',fit);fit();
+document.querySelectorAll('[name=p]').forEach(r=>r.onchange=()=>site.classList.toggle('port',r.value=='port'));
+$('bug').onclick=()=>{const b=site.classList.toggle('bad');$('bug').textContent=b?'Fix it':'Break it';$('say').textContent=b?'Now the page has a bug. Press "Fix it".':'Fixed. The page is working again.'};
+</script>
 </body>
 </html>
