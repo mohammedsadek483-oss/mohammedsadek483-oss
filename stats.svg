@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 318" role="img" aria-label="5 trainings done, 3 web languages, 2 projects done, 4 services, learning React, open to work">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff}.a{font-weight:700;font-size:46px;fill:currentColor}.b{font-weight:700;font-size:21px}.s{fill:#c9d4ff;font-size:17px}@keyframes t{50%{opacity:.25}}.t{animation:t 4s infinite}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="k" x2="0" y2="1"><stop stop-color="#070b2b"/><stop offset=".6" stop-color="#1c2a78"/><stop offset="1" stop-color="#5a3f9e"/></linearGradient><pattern id="p" width="190" height="130" patternUnits="userSpaceOnUse"><g fill="#fff"><circle cx="18" cy="22" r="1.3"/><circle cx="74" cy="64" r=".9"/><circle cx="121" cy="16" r="1.6"/><circle cx="160" cy="88" r="1"/><circle cx="45" cy="108" r="1.2"/><circle cx="102" cy="99" r=".8"/></g></pattern><g id="q"><rect width="308" height="128" rx="18" fill="#070b2b" fill-opacity=".72" stroke="currentColor" stroke-opacity=".6" stroke-width="1.5"/><path d="M24 0h70" stroke="currentColor" stroke-width="5"/></g><clipPath id="c"><rect width="1000" height="318" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)">
+<path fill="url(#k)" d="M0 0h1000v318H0z"/><path class="t" fill="url(#p)" d="M0 0h1000v318H0z"/>
+<g color="#ffd166" transform="translate(24 24)"><use href="#q"/><text x="24" y="60" class="a">5</text><text x="24" y="88" class="b">trainings done</text><text x="24" y="112" class="s">CNRS, BRAC University</text></g>
+<g color="#6ee7ff" transform="translate(346 24)"><use href="#q"/><text x="24" y="60" class="a">3</text><text x="24" y="88" class="b">web languages</text><text x="24" y="112" class="s">HTML5, CSS3, JavaScript</text></g>
+<g color="#ff8f73" transform="translate(668 24)"><use href="#q"/><text x="24" y="60" class="a">2</text><text x="24" y="88" class="b">projects done</text><text x="24" y="112" class="s">portfolio, landing page</text></g>
+<g color="#9dffb0" transform="translate(24 166)"><use href="#q"/><text x="24" y="60" class="a">4</text><text x="24" y="88" class="b">services</text><text x="24" y="112" class="s">design to bug fixing</text></g>
+<g color="#d5a6ff" transform="translate(346 166)"><use href="#q"/><text x="24" y="60" class="a">React</text><text x="24" y="88" class="b">learning now</text><text x="24" y="112" class="s">with modern design</text></g>
+<g color="#ffd166" transform="translate(668 166)"><use href="#q"/><text x="24" y="60" class="a">Open</text><text x="24" y="88" class="b">to work</text><text x="24" y="112" class="s">find me on Upwork</text></g>
+</g>
+</svg>
