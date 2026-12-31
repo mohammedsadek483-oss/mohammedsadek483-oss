@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 255" role="img" aria-label="What I do: responsive websites, landing pages, portfolio websites, bug fixing">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff}.b{font-weight:700}.s{fill:#cfe4df}</style>
+<defs><radialGradient id="k" cx=".82" cy=".45" r=".75"><stop stop-color="#17605a"/><stop offset=".5" stop-color="#0b2f31"/><stop offset="1" stop-color="#061719"/></radialGradient></defs>
+<rect width="800" height="255" rx="16" fill="url(#k)"/>
+<rect x="20" y="20" width="375" height="100" rx="12" fill="#061719" fill-opacity=".75" stroke="#62e6c0" stroke-opacity=".5"/>
+<path transform="translate(42 52)" d="M2 4h26v20H2zM10 32h10M15 24v8M32 14h10v18H32z" fill="none" stroke="#62e6c0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="104" y="66" font-size="22" class="b">Responsive websites</text>
+<text x="104" y="94" font-size="17" class="s">Good on phone and computer</text>
+<rect x="405" y="20" width="375" height="100" rx="12" fill="#061719" fill-opacity=".75" stroke="#8fd3ff" stroke-opacity=".5"/>
+<path transform="translate(427 52)" d="M4 3h34v30H4zM4 11h34M11 18h20M15 25h12" fill="none" stroke="#8fd3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="489" y="66" font-size="22" class="b">Landing pages</text>
+<text x="489" y="94" font-size="17" class="s">One clear page for one goal</text>
+<rect x="20" y="135" width="375" height="100" rx="12" fill="#061719" fill-opacity=".75" stroke="#8fd3ff" stroke-opacity=".5"/>
+<path transform="translate(42 167)" d="M4 3h34v30H4zM21 8a5 5 0 1 1-.1 0M11 28c2-9 18-9 20 0" fill="none" stroke="#8fd3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="104" y="181" font-size="22" class="b">Portfolio websites</text>
+<text x="104" y="209" font-size="17" class="s">Show your work online</text>
+<rect x="405" y="135" width="375" height="100" rx="12" fill="#061719" fill-opacity=".75" stroke="#ffb65c" stroke-opacity=".5"/>
+<path transform="translate(427 167)" d="M14 8L3 18l11 10M28 8l11 10-11 10M24 4l-6 28" fill="none" stroke="#ffb65c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="489" y="181" font-size="22" class="b">Bug fixing</text>
+<text x="489" y="209" font-size="17" class="s">Repair and customize websites</text>
+</svg>
