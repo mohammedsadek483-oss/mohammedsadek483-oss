@@ -1,15 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-label="Mohammed Sadek, Junior Web Developer. A boat with a code sail on the night sea.">
-<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff}.b{font-weight:700}.s{fill:#c9d4ff}@keyframes t{50%{opacity:.25}}.t{animation:t 4s infinite}@keyframes o{50%{transform:translateY(7px) rotate(-1.5deg)}}.o{animation:o 6s ease-in-out infinite;transform-origin:700px 330px}@keyframes v{to{transform:translateX(-200px)}}.v{animation:v 9s linear infinite}.z{animation-duration:15s}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<defs><linearGradient id="k" x2="0" y2="1"><stop stop-color="#070b2b"/><stop offset=".6" stop-color="#1c2a78"/><stop offset="1" stop-color="#5a3f9e"/></linearGradient><pattern id="p" width="190" height="130" patternUnits="userSpaceOnUse"><g fill="#fff"><circle cx="18" cy="22" r="1.3"/><circle cx="74" cy="64" r=".9"/><circle cx="121" cy="16" r="1.6"/><circle cx="160" cy="88" r="1"/><circle cx="45" cy="108" r="1.2"/><circle cx="102" cy="99" r=".8"/></g></pattern><radialGradient id="g"><stop stop-color="#ffb37a" stop-opacity=".95"/><stop offset=".45" stop-color="#ff6f61" stop-opacity=".45"/><stop offset="1" stop-color="#ff6f61" stop-opacity="0"/></radialGradient><radialGradient id="m"><stop stop-color="#fff3c9" stop-opacity=".6"/><stop offset="1" stop-color="#fff3c9" stop-opacity="0"/></radialGradient><linearGradient id="n" x2="1"><stop stop-color="#ffd166"/><stop offset="1" stop-color="#ff7a59"/></linearGradient><clipPath id="c"><rect width="1000" height="420" rx="20"/></clipPath></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Mohammed Sadek, Junior Web Developer from Teknaf, Cox's Bazar">
+<defs>
+<linearGradient id="s" x2="0" y2="1"><stop stop-color="#050720"/><stop offset=".45" stop-color="#1b1c6b"/><stop offset=".75" stop-color="#8a2f86"/><stop offset="1" stop-color="#ff7a4d"/></linearGradient>
+<linearGradient id="w" x2="0" y2="1"><stop stop-color="#5a2a86"/><stop offset=".5" stop-color="#141b62"/><stop offset="1" stop-color="#060a2c"/></linearGradient>
+<linearGradient id="n" gradientUnits="userSpaceOnUse" x1="0" x2="600" spreadMethod="repeat"><stop stop-color="#ffd23f"/><stop offset=".3" stop-color="#ff7a3d"/><stop offset=".5" stop-color="#fff6d0"/><stop offset=".7" stop-color="#ff5c8a"/><stop offset="1" stop-color="#ffd23f"/><animateTransform attributeName="gradientTransform" type="translate" from="0" to="600" dur="6s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="m"><stop offset=".3" stop-color="#ffeeb0" stop-opacity=".75"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></radialGradient>
+<radialGradient id="g"><stop stop-color="#ffc04d" stop-opacity=".8"/><stop offset="1" stop-color="#ff8a2b" stop-opacity="0"/></radialGradient>
+<g id="f" fill="none"><path stroke-width="3" d="M42 0L94 0M38 18L85 41M26 33L59 73M9 41L21 92M-9 41L-21 92M-26 33L-59 73M-38 18L-85 41M-42 0L-94 0M-38 -18L-85 -41M-26 -33L-59 -73M-9 -41L-21 -92M9 -41L21 -92M26 -33L59 -73M38 -18L85 -41"/><g stroke-width="8" stroke-linecap="round"><circle r="106" pathLength="14" stroke-dasharray="0 1"/><circle r="72" pathLength="12" stroke-dasharray="0 1" stroke="#fff"/></g></g>
+<g id="l"><circle r="52" fill="url(#g)"/><path d="M-15-20q15-12 30 0l-5 38h-20z" fill="#ffb03b"/><path d="M-8 0q8-14 16 0l-2 18h-12z" fill="#fff3b8"/></g>
+<clipPath id="c"><rect width="1200" height="600" rx="28"/></clipPath>
+</defs>
+<style>
+text{font-family:Inter,"Segoe UI",Arial,sans-serif}
+.t{animation:t 3s ease-in-out infinite alternate}.u{animation-delay:-3s}
+@keyframes t{to{opacity:.15}}
+.f{animation:f 4.8s ease-out infinite backwards}
+@keyframes f{0%{transform:scale(0);opacity:1}30%{transform:scale(1);opacity:1}55%,to{transform:translateY(22px) scale(1.12);opacity:0}}
+.l{animation:l 16s linear infinite}
+@keyframes l{0%{transform:translate(0,190px);opacity:0}15%,80%{opacity:1}50%{transform:translate(26px,-70px)}to{transform:translate(-10px,-330px);opacity:0}}
+.w{animation:w 9s linear infinite}.x{animation-duration:6s;animation-direction:reverse}.y{animation-duration:4.5s}
+@keyframes w{to{transform:translateX(300px)}}
+.b{transform-origin:860px 500px;animation:b 4s ease-in-out infinite alternate}
+@keyframes b{0%{transform:rotate(-4deg)}to{transform:translateY(-10px) rotate(4deg)}}
+.h{stroke-dasharray:150 1400;animation:h 7s ease-in infinite}
+@keyframes h{0%{stroke-dashoffset:150}16%,to{stroke-dashoffset:-900}}
+.r{animation:r 9s infinite backwards;opacity:0}
+@keyframes r{0%{opacity:0;transform:translateY(16px)}5%,30%{opacity:1;transform:none}35%,to{opacity:0;transform:translateY(-16px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.r1{opacity:1}.h{opacity:0}}
+</style>
 <g clip-path="url(#c)">
-<path fill="url(#k)" d="M0 0h1000v420H0z"/><path class="t" fill="url(#p)" d="M0 0h1000v420H0z"/>
-<ellipse cx="720" cy="315" rx="430" ry="190" fill="url(#g)"/>
-<circle cx="860" cy="100" r="120" fill="url(#m)"/><circle cx="860" cy="100" r="44" fill="#fff3c9"/><g fill="#efdca0"><circle cx="846" cy="88" r="8"/><circle cx="874" cy="112" r="11"/><circle cx="872" cy="82" r="4"/></g>
-<path fill="#2a2468" d="M430 312q70-70 130-32 60-74 140-22 70-50 130-6 90-60 170-4v64z"/><path fill="#191a52" d="M560 316q80-44 150-14 90-46 160-8 70-30 130-8v30z"/>
-<path fill="#10205f" d="M0 312h1000v108H0z"/><g fill="#ffcf8a" opacity=".55"><path d="M640 320h170v3H640zM670 334h110v3H670zM690 350h70v3h-70z"/></g>
-<g class="o"><path fill="#fff" d="M706 150v146h104q-12-98-104-146z"/><path fill="#ffd166" d="M694 172v124h-68q8-78 68-124z"/><path stroke="#3a1d2c" stroke-width="6" d="M700 136v166"/><path fill="#ff7a59" d="M700 136l34 10-34 12z"/><path fill="none" stroke="#1c2a78" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M738 238l-14 14 14 14M764 238l14 14-14 14M756 232l-10 40"/><path fill="#3a1d2c" d="M572 280q30 26 128 26t142-34q-10 78-92 78h-90q-70 0-88-70z"/><path fill="none" stroke="#ff7a59" stroke-width="5" d="M582 304q40 20 120 20t128-26"/></g>
-<path class="v z" fill="#0c1a52" d="M0 352q50-16 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0v90H0z"/><path class="v" fill="#081240" d="M0 382q50-18 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0v60H0z"/>
-<text x="54" y="100" font-size="30" letter-spacing="9" class="s">MOHAMMED</text><text x="50" y="192" font-size="104" class="b" style="fill:url(#n)">SADEK</text>
-<text x="54" y="244" font-size="32" class="b">Junior Web Developer</text><text x="54" y="280" font-size="22" class="s">Teknaf, Cox's Bazar</text>
-</g>
-</svg>
+<path fill="url(#s)" d="M0 0h1200v440H0z"/>
+<path class="t" d="M936 296h0M963 241h0M1050 310h0M398 104h0M1058 253h0M391 58h0M924 165h0M300 56h0M821 241h0M139 40h0M678 235h0M1138 52h0M601 25h0M801 44h0M44 10h0M778 213h0M869 47h0M1169 111h0M691 17h0M849 70h0M216 15h0M1155 106h0M926 270h0M868 206h0M632 20h0M817 318h0M914 142h0M683 161h0M162 56h0" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path class="t u" d="M507 17h0M765 200h0M1000 304h0M384 88h0M646 126h0M107 63h0M233 29h0M1155 325h0M43 45h0M922 137h0M133 33h0M765 281h0M1181 77h0M687 277h0M81 19h0M663 79h0M158 48h0M937 289h0M763 32h0M864 25h0M793 204h0M195 69h0" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+<path class="h" d="M420 -20L1000 250" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<circle class="t" cx="1030" cy="135" r="170" fill="url(#m)"/><circle cx="1030" cy="135" r="62" fill="#fff0bd"/><g fill="#ecd48c"><circle cx="1010" cy="118" r="11"/><circle cx="1050" cy="150" r="15"/><circle cx="1046" cy="106" r="6"/></g>
+<g transform="translate(745 125) scale(1.05)"><use href="#f" class="f" stroke="#ffd23f"/></g><g transform="translate(900 200) scale(.8)"><use href="#f" class="f" stroke="#ff5c8a" style="animation-delay:1.4s"/></g><g transform="translate(560 75) scale(.6)"><use href="#f" class="f" stroke="#5fe3ff" style="animation-delay:2.5s"/></g><g transform="translate(1085 275) scale(.62)"><use href="#f" class="f" stroke="#7dffb0" style="animation-delay:3.4s"/></g>
+<path fill="#4a1f72" d="M560 440q90-120 190-50 90-140 210-40 120-110 240 0v90z"/><path fill="#2c1557" d="M640 440q140-80 260-26 140-80 300-10v36z"/>
+<g transform="translate(700 300) scale(.8)"><use href="#l" class="l" style="animation-duration:15s;animation-delay:-3s"/></g><g transform="translate(1100 330)"><use href="#l" class="l" style="animation-duration:18s;animation-delay:-9s"/></g><g transform="translate(600 330) scale(.55)"><use href="#l" class="l" style="animation-duration:20s;animation-delay:-14s"/></g><g transform="translate(985 330) scale(.6)"><use href="#l" class="l" style="animation-duration:17s;animation-delay:-6s"/></g>
+<path fill="url(#w)" d="M0 430h1200v170H0z"/>
+<path class="t" d="M985 446h90M1000 462h70M970 480h110M1004 498h56" stroke="#ffe9a8" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+<path class="w" fill="#2b2a8c" opacity=".75" d="M-300 470q75-26 150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0V640H-300z"/>
+<g class="b"><path fill="#ffd23f" d="M842 255v213H738q10-130 104-213z"/><path fill="#fff" d="M858 215q130 90 140 253H858z"/><path stroke="#35122e" stroke-width="11" stroke-linecap="round" d="M850 200v280"/><path fill="#ff5c4d" d="M850 196l58 20-58 20z"/><path fill="none" stroke="#1b2a86" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M896 372l-22 22 22 22M940 372l22 22-22 22M926 360l-16 68"/><path fill="#5b1d2e" d="M690 462q170 44 340-6-24 90-90 96H790q-70-8-100-90z"/><path fill="none" stroke="#ffb03b" stroke-width="9" d="M698 482q160 40 324-6"/><circle cx="712" cy="452" r="46" fill="url(#g)"/><circle cx="712" cy="452" r="8" fill="#fff3b8"/></g>
+<path class="w x" fill="#1a2070" d="M-300 520q75-30 150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0V640H-300z"/><path class="w y" fill="#0a0f42" d="M-300 562q75-24 150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0V640H-300z"/>
+<text x="62" y="170" font-size="42" letter-spacing="17" fill="#e4e6ff">MOHAMMED</text>
+<text x="54" y="298" font-size="150" font-weight="900" fill="url(#n)" textLength="500" lengthAdjust="spacingAndGlyphs">SADEK</text>
+<g font-size="38" font-weight="700" fill="#fff"><text class="r r1" x="62" y="356">Junior Web Developer</text><text class="r" x="62" y="356" style="animation-delay:3s">I build beautiful websites</text><text class="r" x="62" y="356" style="animation-delay:6s">I came here to win</text></g>
+<text x="62" y="406" font-size="26" font-weight="700" fill="#1a0b33">Teknaf, Cox's Bazar, Bangladesh</text>
+</g></svg>
