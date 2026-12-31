@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Mohammed Sadek, Junior Web Developer. HTML, CSS and JavaScript. Available for work.">
-<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff}.b{font-weight:700}.s{fill:#cfe4df}.g{animation:r 40s linear infinite;transform-origin:center;transform-box:fill-box}@keyframes r{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.g{animation:none}}</style>
-<defs><radialGradient id="k" cx=".82" cy=".45" r=".75"><stop stop-color="#17605a"/><stop offset=".5" stop-color="#0b2f31"/><stop offset="1" stop-color="#061719"/></radialGradient></defs>
-<rect width="800" height="300" rx="16" fill="url(#k)"/>
-<text x="40" y="72" font-size="25" style="fill:#d9f5ec" letter-spacing="7">MOHAMMED</text>
-<text x="37" y="142" font-size="76" class="b">SADEK</text>
-<rect x="40" y="162" width="74" height="4" rx="2" fill="#ffb65c"/>
-<text x="40" y="203" font-size="25" class="b">Junior Web Developer</text>
-<text x="40" y="234" font-size="20" class="s">HTML5, CSS3, JavaScript</text>
-<text x="40" y="266" font-size="20" class="b" style="fill:#ffb65c">Available for work</text>
-<g fill="none" stroke-width="3" stroke="#62e6c0"><path d="M560 95h-40l-24-24h-46M530 205l-28 32h-52M735 150h33"/><path d="M700 80l24-28h44M700 220l24 28h44" stroke="#ffb65c"/></g>
-<g fill="#061719" stroke-width="3" stroke="#62e6c0"><circle cx="446" cy="71" r="5"/><circle cx="446" cy="237" r="5"/><circle cx="771" cy="150" r="5"/><circle cx="771" cy="52" r="5" stroke="#ffb65c"/><circle cx="771" cy="248" r="5" stroke="#ffb65c"/></g>
-<g class="g"><circle cx="635" cy="150" r="98" fill="none" stroke="#62e6c0" stroke-width="20" stroke-dasharray="25.66 25.66"/><circle cx="635" cy="150" r="88" fill="#0b3335" stroke="#62e6c0" stroke-width="7"/></g>
-<rect x="581" y="110" width="108" height="80" rx="8" fill="#061719" stroke="#ffb65c" stroke-width="4"/><path d="M581 130h108" stroke="#ffb65c" stroke-width="3"/><path d="M618 145l-14 14 14 14M652 145l14 14-14 14M640 141l-10 36" fill="none" stroke="#62e6c0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-label="Mohammed Sadek, Junior Web Developer. A boat with a code sail on the night sea.">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff}.b{font-weight:700}.s{fill:#c9d4ff}@keyframes t{50%{opacity:.25}}.t{animation:t 4s infinite}@keyframes o{50%{transform:translateY(7px) rotate(-1.5deg)}}.o{animation:o 6s ease-in-out infinite;transform-origin:700px 330px}@keyframes v{to{transform:translateX(-200px)}}.v{animation:v 9s linear infinite}.z{animation-duration:15s}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="k" x2="0" y2="1"><stop stop-color="#070b2b"/><stop offset=".6" stop-color="#1c2a78"/><stop offset="1" stop-color="#5a3f9e"/></linearGradient><pattern id="p" width="190" height="130" patternUnits="userSpaceOnUse"><g fill="#fff"><circle cx="18" cy="22" r="1.3"/><circle cx="74" cy="64" r=".9"/><circle cx="121" cy="16" r="1.6"/><circle cx="160" cy="88" r="1"/><circle cx="45" cy="108" r="1.2"/><circle cx="102" cy="99" r=".8"/></g></pattern><radialGradient id="g"><stop stop-color="#ffb37a" stop-opacity=".95"/><stop offset=".45" stop-color="#ff6f61" stop-opacity=".45"/><stop offset="1" stop-color="#ff6f61" stop-opacity="0"/></radialGradient><radialGradient id="m"><stop stop-color="#fff3c9" stop-opacity=".6"/><stop offset="1" stop-color="#fff3c9" stop-opacity="0"/></radialGradient><linearGradient id="n" x2="1"><stop stop-color="#ffd166"/><stop offset="1" stop-color="#ff7a59"/></linearGradient><clipPath id="c"><rect width="1000" height="420" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)">
+<path fill="url(#k)" d="M0 0h1000v420H0z"/><path class="t" fill="url(#p)" d="M0 0h1000v420H0z"/>
+<ellipse cx="720" cy="315" rx="430" ry="190" fill="url(#g)"/>
+<circle cx="860" cy="100" r="120" fill="url(#m)"/><circle cx="860" cy="100" r="44" fill="#fff3c9"/><g fill="#efdca0"><circle cx="846" cy="88" r="8"/><circle cx="874" cy="112" r="11"/><circle cx="872" cy="82" r="4"/></g>
+<path fill="#2a2468" d="M430 312q70-70 130-32 60-74 140-22 70-50 130-6 90-60 170-4v64z"/><path fill="#191a52" d="M560 316q80-44 150-14 90-46 160-8 70-30 130-8v30z"/>
+<path fill="#10205f" d="M0 312h1000v108H0z"/><g fill="#ffcf8a" opacity=".55"><path d="M640 320h170v3H640zM670 334h110v3H670zM690 350h70v3h-70z"/></g>
+<g class="o"><path fill="#fff" d="M706 150v146h104q-12-98-104-146z"/><path fill="#ffd166" d="M694 172v124h-68q8-78 68-124z"/><path stroke="#3a1d2c" stroke-width="6" d="M700 136v166"/><path fill="#ff7a59" d="M700 136l34 10-34 12z"/><path fill="none" stroke="#1c2a78" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M738 238l-14 14 14 14M764 238l14 14-14 14M756 232l-10 40"/><path fill="#3a1d2c" d="M572 280q30 26 128 26t142-34q-10 78-92 78h-90q-70 0-88-70z"/><path fill="none" stroke="#ff7a59" stroke-width="5" d="M582 304q40 20 120 20t128-26"/></g>
+<path class="v z" fill="#0c1a52" d="M0 352q50-16 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0v90H0z"/><path class="v" fill="#081240" d="M0 382q50-18 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0v60H0z"/>
+<text x="54" y="100" font-size="30" letter-spacing="9" class="s">MOHAMMED</text><text x="50" y="192" font-size="104" class="b" style="fill:url(#n)">SADEK</text>
+<text x="54" y="244" font-size="32" class="b">Junior Web Developer</text><text x="54" y="280" font-size="22" class="s">Teknaf, Cox's Bazar</text>
+</g>
 </svg>
