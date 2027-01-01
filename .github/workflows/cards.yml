@@ -1,0 +1,42 @@
+name: Make the profile pictures
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [art/cards.html, .github/workflows/cards.yml]
+permissions:
+  contents: write
+jobs:
+  pictures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Take the pictures
+        run: |
+          test -f art/cards.html || exit 0
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          cat > /tmp/shoot.py <<'PY'
+          from playwright.sync_api import sync_playwright
+          ids = ['banner', 'stats', 'p-portfolio', 'p-landing', 'p-shop', 'p-stack']
+          ids += ['btn-' + x for x in ['portfolio', 'hire', 'services', 'projects', 'training', 'email']]
+          ids += [f'journey-{n}' for n in range(1, 7)]
+          with sync_playwright() as p:
+              page = p.chromium.launch().new_page(viewport={'width': 1240, 'height': 900})
+              page.goto('http://localhost:8000/cards.html', wait_until='networkidle')
+              page.wait_for_selector('body[data-ready]')
+              for i in ids:
+                  page.locator('#' + i).screenshot(path=f'art/{i}.png', omit_background=True)
+          PY
+          python -m http.server 8000 -d art >/dev/null 2>&1 &
+          sleep 2
+          python /tmp/shoot.py
+      - name: Save the pictures
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add art
+          git commit -m "New profile pictures" || exit 0
+          git pull --rebase
+          git push
