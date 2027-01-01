@@ -1,7 +1,7 @@
 <p align="center"><img src="banner.svg" width="100%" alt="Mohammed Sadek, Junior Web Developer from Teknaf, Cox's Bazar"></p>
 
 <p align="center">
-<a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/"><img src="https://img.shields.io/badge/See_my_portfolio-ff5c4d?style=for-the-badge" alt="See my portfolio" height="44"></a>
+<a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/gear.html"><img src="https://img.shields.io/badge/See_my_portfolio-ff5c4d?style=for-the-badge" alt="See my portfolio" height="44"></a>
 <a href="mailto:mohammedsadek483@gmail.com"><img src="https://img.shields.io/badge/Email_me-1b1c6b?style=for-the-badge" alt="Email me" height="44"></a>
 <a href="https://github.com/mohammedsadek483-oss/Mohammed-Sadek"><img src="https://img.shields.io/badge/My_CV-8a2f86?style=for-the-badge" alt="My CV" height="44"></a>
 </p>
@@ -31,7 +31,7 @@ I learn something new every day and work hard to become a better developer.
 
 ## My projects
 
-<p align="center"><a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/"><img src="projects.svg" width="100%" alt="Personal Portfolio: done. Modern Landing Page: done. E-commerce Website: coming soon. Full-Stack Project: learning."></a></p>
+<p align="center"><a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/gear.html"><img src="projects.svg" width="100%" alt="Personal Portfolio: done. Modern Landing Page: done. E-commerce Website: coming soon. Full-Stack Project: learning."></a></p>
 
 ## My training
 
