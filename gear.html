@@ -1,171 +1,180 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mohammed Sadek, web developer</title>
-<meta name="description" content="Mohammed Sadek, junior web developer from Teknaf, Cox's Bazar. I know how engines work. Now I build websites.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;700&family=Anybody:wdth,wght@150,900&display=swap">
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script><script>if(!document.createElement('canvas').getContext('webgl2'))document.documentElement.className='flat'</script>
-<style>
-*{box-sizing:border-box;margin:0}
-:root{--a:#3a22e8;--b:#12077a}
-body{font:400 21px/1.45 "Anek Latin",sans-serif;color:#fff;background:#12077a;overflow-x:clip}
-h1,h2{font-family:Anybody,sans-serif;font-stretch:150%;font-weight:900;line-height:1.04;text-wrap:balance}
-h2{font-size:clamp(30px,4.3vw,66px)}
+<meta name="description" content="Portfolio of Mohammed Sadek, junior web developer from Teknaf, Cox's Bazar. Responsive websites, landing pages, portfolio websites and bug fixing.">
+<meta name="theme-color" content="#ffc61a">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;700&family=Shrikhand&display=swap">
+<style id="paint">
+:root{--ink:#14194f;--sun:#ffc61a;--sea:#00a5a8;--red:#e8192c;--pink:#ff3d8b;--leaf:#0b8f43;--sky:#dff5ff}
+*{margin:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font:500 19px/1.5 'Hind Siliguri',sans-serif;color:var(--ink);background:var(--sun);overflow-x:clip}
+h1,h2,h3,.say{font-family:Shrikhand,serif;font-weight:400;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(42px,7vw,88px);max-width:12em}
 a{color:inherit}
-:focus-visible{outline:4px solid #ffd02b;outline-offset:4px}
-#bg,#gl,#name{position:fixed;inset:0;pointer-events:none}
-#bg{z-index:-3;background:radial-gradient(circle at var(--x,50%) 48%,var(--a),var(--b) 72%)}
-#name{z-index:-2;display:grid;place-items:start center;padding-top:10vh;font:900 18.5vw/1 Anybody,sans-serif;font-stretch:150%;letter-spacing:-.03em;color:#ffd02b}
-#gl{z-index:-1;width:100%;height:100%}.flat #name{position:absolute;inset:0 0 auto}.flat #go{display:none}
-nav{position:fixed;z-index:5;top:0;left:0;right:0;display:flex;gap:4px 26px;padding:14px clamp(20px,4vw,60px);font-weight:700}
-nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}
-nav a:hover{text-decoration:underline;text-underline-offset:6px}
-nav a:first-child{margin-right:auto}
-section{height:190vh;height:190svh}
-section:last-of-type{height:100vh;height:100svh}
-.in{position:sticky;top:0;height:100vh;height:100svh;padding:90px clamp(20px,4vw,60px) clamp(28px,6vh,64px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.in>*{max-width:min(600px,43vw)}
-.r .in{align-items:flex-end}
-.r .in>*{width:100%}
-.hero .in{flex-flow:row wrap;align-content:flex-end;align-items:flex-end;justify-content:space-between}
-.hero h1{font-size:clamp(25px,2.7vw,42px);max-width:12em}
-.in p{margin-top:20px}
-button,.b{display:inline-flex;align-items:center;min-height:62px;padding:4px 32px 0;border:0;border-radius:14px;background:#ffd02b;color:#1b0b5e;font:700 23px "Anek Latin",sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 7px 0 #c47a00;transition:transform .1s,box-shadow .1s}
-button:hover,.b:hover{background:#ffe27a}
-button:active,.b:active,button[aria-pressed=true]{transform:translateY(6px);box-shadow:0 1px 0 #c47a00}
-ul,ol{list-style:none;padding:0;margin-top:26px;width:100%}
-li{display:flex;justify-content:space-between;gap:20px;padding:11px 0 7px;border-top:2px solid rgba(255,255,255,.35);line-height:1.25}
-li b{font-size:25px}
-li span{text-align:right}
-.go{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px}
+svg{display:block;overflow:visible}
+svg [style]{fill:var(--c)}
+svg .st{stroke:#35b44a}
+svg .l{stroke-width:2.4}
+.k{max-width:1180px;margin:auto;padding:0 24px;position:relative}
+#top{position:relative;height:max(660px,100svh);overflow:hidden;cursor:pointer;touch-action:manipulation}
+#top .k{height:100%;position:static}
+#say{position:absolute;z-index:4;left:max(24px,calc(50vw - 566px));top:clamp(40px,11vh,120px);pointer-events:none}
+h1{font-size:clamp(62px,7.6vw,110px);line-height:.86}
+#say p{font-size:clamp(21px,2.1vw,30px);font-weight:700;margin-top:26px;max-width:17em;line-height:1.3}
+#plant{pointer-events:auto;margin-top:22px;font:700 19px 'Hind Siliguri',sans-serif;color:#fff;background:var(--red);border:3px solid var(--ink);border-radius:99px;padding:12px 24px;cursor:pointer;box-shadow:0 5px 0 var(--ink)}
+#plant:active{transform:translateY(5px);box-shadow:none}
+#win{position:absolute;z-index:1;right:max(3vw,calc(50vw - 590px));bottom:70px;width:clamp(330px,37vw,500px);height:min(76%,660px);border:5px solid var(--ink);border-bottom:0;border-radius:50% 50% 0 0/36% 36% 0 0;background:repeating-conic-gradient(from 0deg at 50% 100%,#00a5a8 0 7.5deg,#12b9b4 0 15deg);box-shadow:0 0 0 12px #fff,0 0 0 17px var(--ink),0 0 0 31px var(--red),0 0 0 36px var(--ink)}
+#me{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:106%;height:auto;max-width:none}
+#back,#front{position:absolute;left:0;bottom:0;width:100%;height:100%;pointer-events:none}
+#back{z-index:0}#front{z-index:3}
+#soil{position:absolute;z-index:3;left:0;right:0;bottom:0;height:72px;background:var(--leaf);border-top:5px solid var(--ink)}
+.edge{height:34px;position:relative;z-index:5;background:radial-gradient(circle at 17px 0,var(--a) 0 11px,#fff 11.5px 14px,var(--ink) 14.5px 17px,transparent 17.5px) 0 0/34px 34px repeat-x,var(--b)}
+section{padding:70px 0 90px}
+.lead{font-size:clamp(20px,1.9vw,25px);max-width:32em;margin:18px 0 46px}
+#do{background:var(--sea);color:#fff}
+.packs{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.pack{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--p);border:4px solid var(--ink);border-radius:6px 6px 14px 14px;text-align:center;box-shadow:0 8px 0 #0a5f66;transition:transform .25s}
+.pack:nth-child(odd){transform:rotate(-1.4deg)}.pack:nth-child(even){transform:rotate(1.2deg)}
+.pack:hover,.pack:focus-visible{transform:translateY(-10px) rotate(0)}
+.pack i{display:block;height:20px;border-bottom:4px solid var(--ink);background:repeating-linear-gradient(90deg,#fff 0 12px,var(--red) 0 24px)}
+.pack svg{width:100%;height:auto;margin-top:10px}
+.pack h3{font-size:clamp(23px,2.3vw,31px);padding:4px 10px 8px;color:var(--ink)}
+.pack p{background:#fff;border-top:4px solid var(--ink);padding:14px 14px 4px;flex:1;line-height:1.35;font-size:18px}
+.pack b{background:#fff;padding:8px 10px 16px;border-radius:0 0 10px 10px;color:#c40f22;text-decoration:underline;text-underline-offset:4px}
+#work{background:var(--sky)}
+.bed{display:grid;grid-template-columns:repeat(4,1fr);margin-top:-10px}
+.bed div{display:flex;flex-direction:column}
+.bed svg{width:100%;height:auto}
+.bed article{flex:1;background:var(--leaf);border-top:5px solid var(--ink);color:#fff;padding:22px 20px 30px}
+.bed h3{font-size:clamp(25px,2.6vw,36px)}
+.bed p{margin-top:6px;line-height:1.35}
+#learn{background:#fff}
+#learn ul{list-style:none;padding:0;margin-top:40px;border-left:7px solid var(--leaf);border-radius:4px}
+#learn li{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:0 14px;padding:13px 0;font-size:clamp(20px,2vw,26px);font-weight:700}
+#learn li svg{width:70px;height:50px}
+#learn span{font-weight:500;text-align:right}
+#hi{background:var(--red);color:#fff;text-align:center;padding-bottom:110px}
+.say{font-size:clamp(38px,6.6vw,92px);max-width:11em;margin:auto}
+#hi a{font-weight:700}
+#mail{display:inline-block;margin:36px 0 26px;font-size:clamp(17px,3.1vw,36px);background:var(--sun);color:var(--ink);border:4px solid var(--ink);border-radius:99px;padding:14px clamp(18px,3vw,30px);text-decoration:none;box-shadow:0 7px 0 var(--ink)}
+#hi .more a{margin:0 14px;text-underline-offset:5px}
+:focus-visible{outline:4px solid var(--ink);outline-offset:4px}
+.g{animation:grow 1.1s cubic-bezier(.3,1.5,.5,1) both;animation-delay:var(--d,0s);transform-origin:0 0}
+.h{animation:bloom .8s cubic-bezier(.3,1.7,.5,1) both;animation-delay:calc(var(--d,0s) + .6s)}
+.s{animation:sway var(--t,5s) ease-in-out infinite alternate;transform-origin:0 0}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes bloom{from{transform:scale(0) rotate(-90deg)}}
+@keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+.still .s{animation-play-state:paused}
+#fly{position:absolute;z-index:6;left:0;top:0;width:54px;height:44px;pointer-events:none}
+#fly g{animation:flap .34s ease-in-out infinite alternate}
+@keyframes flap{to{transform:scaleX(.25)}}
+.still #fly{display:none}
 @media(max-width:820px){
-body{font-size:18px}
-nav{gap:0 18px;font-size:17px;padding:8px 20px}
-#name{padding-top:13vh}
-.in,.r .in{justify-content:flex-end;align-items:flex-start;padding:70px 20px 26px}
-.in>*{max-width:100%}
-.hero .in{flex-flow:column;justify-content:flex-end;align-items:flex-start;gap:20px}
-.in p{margin-top:10px}ul,ol{margin-top:14px}li{padding:7px 0 4px}li b{font-size:19px}
-button,.b{min-height:54px;font-size:20px;padding:4px 24px 0}.go{margin-top:18px}
+ .packs{grid-template-columns:1fr 1fr;gap:20px 14px}.pack p{font-size:17px;padding:12px 8px 2px}
+ .bed{grid-template-columns:1fr 1fr}.bed article{padding:16px 14px 24px}
+ #top{height:max(700px,100svh)}#say{top:34px;left:22px}h1{font-size:min(13.4vw,96px)}#say p{margin-top:16px;font-size:20px}#plant{margin-top:14px;padding:9px 20px;font-size:18px}
+ #win{right:50%;margin-right:max(-37vw,-165px);width:min(74vw,330px);height:min(44%,350px);box-shadow:0 0 0 8px #fff,0 0 0 12px var(--ink),0 0 0 21px var(--red),0 0 0 25px var(--ink)}
+ #learn li{grid-template-columns:54px 1fr;padding:9px 0}#learn li svg{width:54px}#learn span{grid-column:2;text-align:left;font-size:18px}
 }
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}#fly{display:none}}
 </style>
-</head>
+<style>
+#bar{position:fixed;z-index:50;left:50%;bottom:10px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:#14194f;color:#fff;border:3px solid #fff;border-radius:99px;padding:6px 8px 6px 18px;font:700 16px/1.2 'Hind Siliguri',sans-serif;box-sizing:border-box;max-width:calc(100vw - 12px)}
+#bar span{min-width:150px}
+#bar button{font:inherit;color:#fff;background:#4a5080;border:0;border-radius:99px;min-height:42px;padding:0 15px;cursor:pointer}
+#bar button[aria-checked=true]{background:#ffc61a;color:#14194f}
+#bar button:focus-visible{outline:3px solid #fff}
+@media(max-width:480px){#bar{font-size:15px;padding-left:14px}#bar span{min-width:112px;max-width:128px}#bar button{padding:0 12px}}
+</style>
 <body>
-<div id="bg"></div><div id="name" aria-hidden="true">SADEK</div><canvas id="gl" aria-hidden="true"></canvas>
-<nav><a href="#top">Mohammed Sadek</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<header id="top">
+ <svg id="back" width="600" height="220" aria-hidden="true"></svg>
+ <div id="say"><h1>Mohammed<br>Sadek</h1>
+ <p>Junior web developer from Teknaf, Cox's Bazar. I grow plain ideas into websites full of life.</p>
+ <button id="plant">Plant a flower</button></div>
+ <div id="win"><img id="me" src="art/me.png" width="240" alt="Mohammed Sadek in a dark suit and blue tie"></div>
+ <svg id="front" width="600" height="220" aria-hidden="true"></svg><div id="soil"></div>
+ <svg id="fly" viewBox="-27 -22 54 44" width="54" height="44" aria-hidden="true"></svg>
+</header>
 <main>
-<section class="hero" id="top"><div class="in">
-<h1>I know how engines work. Now I build websites.</h1>
-<button id="go" aria-pressed="false">Start the engine</button>
+<section id="do"><div class="k"><h2>Pick a seed, I will grow it</h2>
+<p class="lead">Choose what you need. Each packet opens an email to me.</p>
+<div class="packs">
+<a class="pack" style="--p:#ffc61a" href="mailto:mohammedsadek483@gmail.com?subject=I%20need%20a%20responsive%20website"><i></i><svg data-f="0" viewBox="0 0 240 190"></svg><h3>Responsive website</h3><p>Looks good on every phone and computer.</p><b>Ask for this</b></a>
+<a class="pack" style="--p:#ff9cc4" href="mailto:mohammedsadek483@gmail.com?subject=I%20need%20a%20landing%20page"><i></i><svg data-f="1" viewBox="0 0 240 190"></svg><h3>Landing<br>page</h3><p>One clear page for one goal.</p><b>Ask for this</b></a>
+<a class="pack" style="--p:#9be3c0" href="mailto:mohammedsadek483@gmail.com?subject=I%20need%20a%20portfolio%20website"><i></i><svg data-f="2" viewBox="0 0 240 190"></svg><h3>Portfolio website</h3><p>Your work, shown to the world.</p><b>Ask for this</b></a>
+<a class="pack" style="--p:#ffb07a" href="mailto:mohammedsadek483@gmail.com?subject=Please%20fix%20my%20website"><i></i><svg data-f="3" viewBox="0 0 240 190"></svg><h3>Bug<br>fixing</h3><p>Your website repaired and improved.</p><b>Ask for this</b></a>
+</div></div></section>
+<div class="edge" style="--a:#00a5a8;--b:#dff5ff"></div>
+<section id="work" style="padding-bottom:0"><div class="k"><h2>My garden of projects</h2>
+<p class="lead">A flower is finished. A bud is coming soon. A sprout is what I am learning.</p></div>
+<div class="bed">
+<div><svg data-s="3" viewBox="0 0 300 330"></svg><article><h3>Portfolio</h3><p>In bloom. You are standing in it.</p></article></div>
+<div><svg data-s="2" viewBox="0 0 300 330"></svg><article><h3>Landing page</h3><p>In bloom. Finished.</p></article></div>
+<div><svg data-s="1" viewBox="0 0 300 330"></svg><article><h3>Online shop</h3><p>A bud. Coming soon.</p></article></div>
+<div><svg data-s="0" viewBox="0 0 300 330"></svg><article><h3>Full-stack app</h3><p>A sprout. Learning now.</p></article></div>
 </div></section>
-<section id="services"><div class="in">
-<h2>I open a problem and look at every part</h2>
-<ul><li><b>Responsive websites</b><span>Good on phone and computer</span></li><li><b>Landing pages</b><span>One page for one goal</span></li><li><b>Portfolio websites</b><span>Your work, ready to show</span></li><li><b>Bug fixing</b><span>I find it and repair it</span></li></ul>
-<p>HTML5, CSS3, JavaScript, Git, GitHub</p>
-</div></section>
-<section class="r" id="projects"><div class="in">
-<h2>Then I build it into a website</h2>
-<ul><li><b>Personal Portfolio</b><span>Done, you are in it</span></li><li><b>Modern Landing Page</b><span>Done</span></li><li><b>E-commerce Website</b><span>Coming soon</span></li><li><b>Full-Stack Project</b><span>Learning now</span></li></ul>
-</div></section>
-<section id="training"><div class="in">
-<h2>Every course is one step up</h2>
-<ol><li><b>Small Engine Mechanic 1</b><span>CNRS</span></li><li><b>Small Engine Mechanic 2</b><span>CNRS</span></li><li><b>Advanced ICT</b><span>CNRS</span></li><li><b>CHW Training</b><span>CNRS</span></li><li><b>LIT Training</b><span>BRAC University</span></li><li><b>Spoken English</b><span>Learning now</span></li></ol>
-</div></section>
-<section class="r" id="contact"><div class="in">
-<h2>I am ready to take off. Do you have work for me?</h2>
-<p>From Teknaf, Cox's Bazar. My next stop is full-stack developer and Top Rated on Upwork.</p>
-<div class="go"><a class="b" href="mailto:mohammedsadek483@gmail.com">Email me</a><a class="b" href="https://github.com/mohammedsadek483-oss">See my GitHub</a></div>
-<p>mohammedsadek483@gmail.com</p>
-</div></section>
+<section id="learn"><div class="k"><h2>What made me grow</h2>
+<p class="lead">I work with HTML5, CSS3, JavaScript, Git, GitHub, VS Code and Chrome DevTools. I am learning React.js now.</p>
+<ul>
+<li><svg data-l="1" viewBox="0 0 70 50" width="70" height="50"></svg>Advanced ICT course <span>CNRS</span></li>
+<li><svg data-l="1" viewBox="0 0 70 50" width="70" height="50"></svg>LIT Training <span>BRAC University</span></li>
+<li><svg data-l="1" viewBox="0 0 70 50" width="70" height="50"></svg>CHW Training <span>CNRS</span></li>
+<li><svg data-l="1" viewBox="0 0 70 50" width="70" height="50"></svg>Small Engine Mechanic, Level 1 and 2 <span>CNRS</span></li>
+<li><svg data-l="0" viewBox="0 0 70 50" width="70" height="50"></svg>Spoken English <span>Learning now</span></li>
+</ul></div></section>
+<div class="edge" style="--a:#fff;--b:#e8192c"></div>
+<section id="hi"><div class="k"><p class="say">I did not come here to give up, I came here to win.</p>
+<a id="mail" href="mailto:mohammedsadek483@gmail.com">mohammedsadek483@gmail.com</a>
+<p class="more"><a href="https://github.com/mohammedsadek483-oss">GitHub</a> <a href="https://github.com/mohammedsadek483-oss/Mohammed-Sadek">My CV</a></p></div></section>
 </main>
-<script type="module">
-import * as T from 'three';
-import {RoundedBoxGeometry as RB} from 'three/addons/geometries/RoundedBoxGeometry.js';
-const $=s=>document.querySelector(s),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,H=Math.PI/2;
-const R=new T.WebGLRenderer({canvas:$('#gl'),alpha:true,antialias:true});
-R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.15;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
-const S=new T.Scene(),C=new T.PerspectiveCamera(30,1,.1,100);
-// coloured studio lights, seen as reflections in the metal
-{const e=new T.Scene();e.background=new T.Color('#1a1245');for(const[c,i,x,y,z,w,h]of[['#ffffff',9,0,9,2,9,5],['#ff3d8b',8,-9,1,2,4,9],['#22d3ff',8,9,2,1,4,9],['#ffb02e',7,0,-7,5,10,4],['#ffffff',5,-4,4,9,2,7]]){const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(i),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);e.add(m)}S.environment=new T.PMREMGenerator(R).fromScene(e,.03).texture}
-const L=new T.DirectionalLight('#fff3dc',2.6);L.position.set(4,8,7);L.castShadow=true;L.shadow.mapSize.set(1024,1024);Object.assign(L.shadow.camera,{left:-6,right:6,top:6,bottom:-6});L.shadow.bias=-.0008;L.shadow.normalBias=.03;S.add(L);
-const W=new T.Group();S.add(W);
-const paint=c=>new T.MeshPhysicalMaterial({color:c,roughness:.38,metalness:.1,clearcoat:1,clearcoatRoughness:.08}),metal=(c,r=.2)=>new T.MeshStandardMaterial({color:c,metalness:1,roughness:r});
-const red=paint('#f0281e'),sun=paint('#ffb800'),sea=paint('#00b8a9'),white=Object.assign(paint('#fff4dc'),{envMapIntensity:.45}),pink=paint('#ff3d8b'),steel=metal('#dfe3ee',.22),brass=metal('#ffc24d',.24),dark=metal('#5b5a78',.35);
-const box=(x,y,z,r=.07)=>new RB(x,y,z,3,r),cyl=(a,b,h,n=40)=>new T.CylinderGeometry(a,b,h,n);
-const parts=[];
-// each part has one pose per section: [x,y,z, rx,ry,rz, sx,sy,sz]
-function P(g,m,...p){const o=g.isObject3D?g:new T.Mesh(g,m);o.traverse(k=>{k.castShadow=k.receiveShadow=true});W.add(o);
-const q=p.map(a=>{const s=a[6]??1;return{p:new T.Vector3(a[0],a[1],a[2]),q:new T.Quaternion().setFromEuler(new T.Euler(a[3]||0,a[4]||0,a[5]||0)),s:new T.Vector3(s,a[7]??s,a[8]??s)}});
-parts.push({o,q,d:(parts.length*.37)%1});return o}
-const grp=(...a)=>{const g=new T.Group();for(const[ge,m,x=0,y=0,z=0,rx=0,rz=0]of a){const o=new T.Mesh(ge,m);o.position.set(x,y,z);o.rotation.set(rx,0,rz);g.add(o)}return g};
-function gear(n,a,b,d){const s=new T.Shape();for(let k=0;k<n*4;k++){const t=(Math.floor(k/4)+[0,.14,.42,.56][k%4])*2*Math.PI/n,r=k%4==1||k%4==2?b:a;s[k?'lineTo':'moveTo'](r*Math.cos(t),r*Math.sin(t))}
-for(let i=0;i<6;i++){const h=new T.Path(),t=i*Math.PI/3;h.absarc(Math.cos(t)*a*.62,Math.sin(t)*a*.62,a*.2,0,7,true);s.holes.push(h)}
-const g=new T.ExtrudeGeometry(s,{depth:d,bevelSize:.03,bevelThickness:.03,bevelSegments:2,curveSegments:20});g.translate(0,0,-d/2);return g}
-// the engine
-P(box(2.3,1.7,1.7,.22),red,[0,-1.15,0],[0,-1.9,0],[-1.15,.42,.24,0,0,0,1.4,.9,.12],[-3.3,-2.35,.2,0,.3,0,.4],[0,-1.4,0,0,0,0,.56,.45,.76]);
-P(box(2.9,.25,2.1,.1),white,[0,-2.12,0],[0,-3.2,0],[0,0,0,H,0,0,2.2,.8,2.15],[0,-2.75,0,0,0,0,2.5,1,1.2],[-.5,-2.85,0,0,0,0,1.9,.9,1.3]);
-const core=P(cyl(.74,.74,1.9),dark,[0,.55,0],[0,-.1,-1.9,.5,0,.4],[-3.7,-2,-.3,.5,0,.6,.4],[-2.2,-2.35,.9,0,0,H,.35],[-2.55,-.55,-.6,0,0,0,.16,2.3,.16]);
-const fins=[];
-const web=[[0,1.95,.2,H,0,0,3.05,1,.24],[-2.08,-1.35,.2,H,0,0,.95,1,.6],[0,-1.35,.2,H,0,0,.95,1,.6],[2.08,-1.35,.2,H,0,0,.95,1,.6],[-1.45,.85,.42,H,0,0,1,1,.12],[-1.75,.5,.42,H,0,0,.7,1,.08],[-1.6,.25,.42,H,0,0,.85,1,.08],[.7,1.95,.34,H,0,0,1.1,.5,.1]];
-for(let i=0;i<8;i++)fins.push(P(box(2.05,.1,1.85,.045),[steel,pink,sun,sea,white,white,white,white][i].clone(),[0,-.13+i*.2,0],[0,-.55+i*.36,0,0,i*.09,0],web[i],
-i<6?[-2.5+i*1.02,-2+i*.62,0,0,0,0,.52,2.6,.8]:[i==6?2.55:2.87,i==6?1.95:2.45,0,H,0,0,.02+(i==7)*.3,1,i==6?.9:.36],
-[[-1.15,-1.45,0,H,.45,0,.5,1.3,.75],[1.15,-1.45,0,H,-.45,0,.5,1.3,.75],[0,-1.5,1.05,0,0,H,.72,1.3,.5],[0,-1.5,-1.05,0,0,H,.72,1.3,.5]][i]||[-2.2,-5.4+i*.88,-.5,0,0,0,.45,1,.35]));
-const head=P(grp([box(1.75,.34,1.55,.08),brass],[box(1.3,.16,.16,.05),brass,0,.22,.45],[box(1.3,.16,.16,.05),brass,0,.22,0],[box(1.3,.16,.16,.05),brass,0,.22,-.45]),0,[0,1.68,0],[0,2.95,0],[-1.95,-.2,.42,H,0,0,.55,.5,.22],[-3.4,-1.45,.2,.2,.4,0,.35],[0,-1.95,0,0,0,0,.6,.9,.68]);
-P(grp([cyl(.17,.2,.55),white,0,.25],[cyl(.28,.28,.18,6),steel,0,-.05],[cyl(.07,.07,.3),steel,0,.62],[cyl(.11,.11,.3),steel,0,-.28]),0,[0,2.1,0],[0,4,0],[3.75,2.2,.3,0,0,-.5,.8],[-3.4,-1.1,.2,0,0,0,.5],[0,2.7,0,0,0,0,.75]);
-const piston=P(grp([cyl(.6,.6,.72),steel],[cyl(.615,.615,.06),dark,0,.2],[cyl(.615,.615,.06),dark,0,.06],[cyl(.15,.15,1.22),brass,0,-.1,0,H],[box(.26,1.2,.2,.08),steel,0,-.75]),0,[0,.6,0,0,0,0,.9],[1.9,1.1,.4,0,0,-.35],[-3.8,1.6,.5,.4,0,.5,.7],[-2.5,-1.1,0,0,0,0,.48],[2.25,1.7,-.3,.3,0,-.6,.6]);
-const fly=P(grp([gear(22,1.05,1.24,.24),sun],[cyl(.34,.34,.5),steel,0,0,.05,H],[cyl(.15,.15,.7,6),brass,0,0,.08,H]),0,[0,-1.05,1.1],[-1.9,-1.5,1.6,0,.5,0],[1.85,.42,.42,0,0,0,.72,.72,.6],[-1,2,-1.6,0,0,0,1],[0,1.15,.84,0,0,0,.44]);
-{const c=new T.CatmullRomCurve3([[0,0,0],[-.5,.05,0],[-.75,-.25,0],[-.78,-.8,0]].map(a=>new T.Vector3(...a)));P(grp([new T.TubeGeometry(c,30,.17,16),brass],[cyl(.42,.42,1.25),steel,-.78,-1.35],[cyl(.44,.44,.08),dark,-.78,-1],[cyl(.44,.44,.08),dark,-.78,-1.7]),0,[-.95,.75,0],[-1.7,1.6,0,0,0,.25],[-4,-.3,.2,0,0,.3,.55],[-2.5,-2.3,-.6,0,0,H,.3],[-.68,.35,.1,0,0,0,.72])}
-P(grp([cyl(.3,.3,.7),steel,0,0,0,0,H],[cyl(.52,.52,.42),pink,.5,0,0,0,H],[cyl(.54,.54,.07),white,.5,0,0,0,H]),0,[1.25,.2,0],[2.1,-.3,.2],[3.9,.5,.4,0,.5,.3,.7],[-1.6,-2.3,.9,0,0,0,.3],[.85,.1,0,0,0,0,.62]);
-P(grp([new T.CapsuleGeometry(.5,1,12,32),sea,0,0,0,0,H],[cyl(.17,.17,.2),brass,.3,.52]),0,[1.25,1.35,-.35],[2,2.7,-.4,0,0,-.15],[3.7,-1.5,-.2,0,0,.6,.65],[3.3,-2.2,.6,0,.4,0,.4],[0,.45,0,0,0,H,2,1.7,1.7]);
-{class Q extends T.Curve{getPoint(t){const a=t*12*Math.PI;return new T.Vector3(Math.cos(a)*.3,t*1.3-.65,Math.sin(a)*.3)}}P(new T.TubeGeometry(new Q,220,.055,10),pink,[0,.6,0,0,0,0,.7],[-1.7,2.9,.4,0,0,.5],[0,-2.65,.5,0,0,H,.9],[3.4,-1.5,.2,0,0,0,.6],[1.9,-2.15,.4,0,0,0,.8])}
-for(let i=0;i<7;i++){const c=Math.floor(i/2)*2-1,d=i%2*2-1,t=i*.9;P(grp([cyl(.15,.15,.14,6),[red,sun,sea][i%3].clone()],[cyl(.075,.075,.5),steel,0,-.3]),0,i<4?[c*.66,1.95,d*.58]:[(i-5)*.85,-.45,.95,H],i<4?[c*1.05,3.6,d*.8]:[(i-5)*1,-.9,2.2,H],i<3?[-2.85+i*.3,1.95,.36,H,0,0,.75,.3,.75]:[(i-4.5)*1.65,i==3||i==6?2.8:-2.9,.5,1,0,t,.9],[-3.6+i*.35,-2.55,.9,0,0,0,.6],[3.1*Math.cos(t+.4),1.4+1.5*Math.sin(t*1.7),-1,t,0,t,.5])}
-// words on the 3D website
-const me=new Image;me.crossOrigin='anonymous';me.onload=()=>write();me.src='https://avatars.githubusercontent.com/u/340905746?v=4';
-const cv=document.createElement('canvas');cv.width=1240;cv.height=840;const label=new T.Mesh(new T.PlaneGeometry(6.2,4.2),new T.MeshBasicMaterial({map:new T.CanvasTexture(cv),transparent:true,opacity:0,toneMapped:false}));label.position.z=.72;W.add(label);
-function write(){const x=cv.getContext('2d');x.clearRect(0,0,1240,840);x.fillStyle='#1b0b5e';x.textBaseline='middle';x.font='700 30px "Anek Latin",sans-serif';x.fillText('your-business.com',650,32);x.textAlign='center';[['Shop',204],['About',620],['Contact',1036]].forEach(([t,a])=>{x.fillStyle=t=='Shop'||t=='Contact'?'#fff':'#1b0b5e';x.font='900 40px Anybody,sans-serif';x.fillText(t,a,692)});x.textAlign='left';if(me.width&&me.complete){x.save();x.beginPath();x.arc(990,336,138,0,7);x.fillStyle='#fff';x.fill();x.beginPath();x.arc(990,336,128,0,7);x.clip();x.drawImage(me,862,208,256,256);x.restore()}label.material.map.needsUpdate=true}
-write();document.fonts.ready.then(write);label.material.map.colorSpace=T.SRGBColorSpace;
-// stars, for the last section
-const sa=new Float32Array(900).map((_,i)=>(Math.random()-.5)*[34,20,8][i%3]-[0,0,9][i%3]),stars=new T.Points(new T.BufferGeometry().setAttribute('position',new T.BufferAttribute(sa,3)),new T.PointsMaterial({color:'#fff',size:.07,transparent:true}));S.add(stars);
-// sparks
-const N=140,sp=new Float32Array(N*3),sv=[];const sg=new T.BufferGeometry();sg.setAttribute('position',new T.BufferAttribute(sp,3));const sparks=new T.Points(sg,new T.PointsMaterial({color:'#ffd02b',size:.09,transparent:true}));W.add(sparks);sparks.frustumCulled=false;for(let i=0;i<N;i++)sv.push({l:0,v:new T.Vector3}),sp[i*3+1]=-99;
-// size and scroll
-const sec=[...document.querySelectorAll('section')],side=[0,1,-1,1,-1],view=[[6.9,-.05,.55],[9.6,.4,.6],[9,0,-.32],[8.2,.05,.35],[8.4,.5,-.35]];
-const cols=[['#4a2cff','#12077a'],['#c21aa0','#4a0a5c'],['#008f86','#00333f'],['#e0480a','#7a1206'],['#33209c','#0a0533']].map(a=>a.map(c=>new T.Color(c)));
-const mid=['#6a22c8','#260a66'].map(c=>new T.Color(c));let vw,vh,phone;function size(){vw=document.documentElement.clientWidth;vh=$('#gl').clientHeight;phone=vw<821;R.setPixelRatio(Math.min(devicePixelRatio,phone?1.6:1.8));R.setSize(vw,vh,false);C.aspect=vw/vh;C.updateProjectionMatrix()}
-addEventListener('resize',size);size();
-const mix=(a,b,t)=>a+(b-a)*t,ease=t=>t*t*t*(t*(6*t-15)+10),cl=t=>Math.min(1,Math.max(0,t));
-function stage(){const y=scrollY,v=innerHeight;let i=0;while(i<4&&y>=sec[i+1].offsetTop)i++;if(i==4)return 4;const e=sec[i+1].offsetTop,a=e-v;return i+cl((y-a)/(v*.96))}
-let F=stage(),mx=0,my=0,cx=0,cy=0,drag=0,dv=0,down=null,rpm=calm?0:.25,on=false,ang=0;
-addEventListener('pointermove',e=>{mx=e.clientX/vw-.5;my=e.clientY/vh-.5;if(down!==null){dv=(e.clientX-down)*.008;drag+=dv;down=e.clientX}});
-addEventListener('pointerdown',e=>{if(!e.target.closest('a,button'))down=e.clientX});for(const n of['pointerup','pointercancel'])addEventListener(n,()=>down=null);
-// engine sound, only after the button is pressed
-let ac,gain,osc;$('#go').onclick=e=>{on=!on;e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'Stop the engine':'Start the engine';
-if(!ac){ac=new AudioContext;gain=ac.createGain();gain.gain.value=0;const f=ac.createBiquadFilter();f.type='lowpass';f.frequency.value=420;osc=[1,.5,1.51].map(k=>{const o=ac.createOscillator();o.type='sawtooth';o.k=k;o.connect(f);o.start();return o});const am=ac.createGain(),lfo=ac.createOscillator(),d=ac.createGain();am.gain.value=.5;d.gain.value=.5;lfo.type='square';lfo.connect(d).connect(am.gain);lfo.start();osc.lfo=lfo;f.connect(am).connect(gain).connect(ac.destination)}ac.resume()};
-const tA=new T.Color,tB=new T.Color,clock=new T.Clock;let time=0;
-function frame(){const dt=Math.min(.05,clock.getDelta());time+=dt;
-F+=(stage()-F)*(calm?1:1-Math.exp(-dt*7));const i=Math.min(3,Math.floor(F)),f=F-i,near=k=>cl(1-Math.abs(F-k)*2.4);
-rpm+=((on?3:calm?0:.25)*near(0)-rpm)*dt*2.2;ang+=rpm*dt*9;
-if(ac){const g=on?near(0)*.11:0;gain.gain.setTargetAtTime(g,ac.currentTime,.12);osc.forEach(o=>o.frequency.setTargetAtTime((34+rpm*17)*o.k,ac.currentTime,.1));osc.lfo.frequency.setTargetAtTime(5+rpm*6,ac.currentTime,.1)}
-for(const k of parts){const t=ease(cl(f*1.45-k.d*.45)),a=k.q[i],b=k.q[i+1];k.o.position.lerpVectors(a.p,b.p,t);const arc=Math.sin(t*Math.PI);k.o.position.z+=arc*(1+k.d*1.6);k.o.position.x+=arc*(k.d-.5)*2.4;k.o.quaternion.slerpQuaternions(a.q,b.q,t);k.o.scale.lerpVectors(a.s,b.s,t);if(arc>.001)k.o.rotateY(t*Math.PI*2)}
-if(!calm){const n1=near(1);parts.forEach((k,j)=>{k.o.position.y+=Math.sin(time*1.3+j)*.05*n1})}
-fly.rotateZ(-ang-F*5-(calm?0:time*.15));piston.position.y+=Math.sin(ang*2)*.3*near(0);head.position.y+=Math.sin(ang*2)*.025*rpm*near(0);
-{const k=near(3);if(k>0){const s=calm?0:(time*.9)%6,n=Math.floor(s),u=s-n,to=Math.min(5,n+1),hop=n<5?ease(u):0;const x=-2.5+mix(n,to,hop)*1.02,y=-1.3+mix(n,to,hop)*.62+(n<5?Math.sin(u*Math.PI)*.75:Math.abs(Math.sin(u*9))*.25);piston.position.lerp(tv.set(x,y,0),k)}}
-label.material.opacity=cl(near(2)*3-2);
-for(let j=0;j<N;j++){const s=sv[j];if(s.l>0){s.l-=dt;s.v.y-=dt*7;sp[j*3]+=s.v.x*dt;sp[j*3+1]+=s.v.y*dt;sp[j*3+2]+=s.v.z*dt}else{sp[j*3+1]=-99;if(F>3.85&&!calm){if(Math.random()<.14){s.l=.3+Math.random()*.5;sp[j*3]=(Math.random()-.5)*.7;sp[j*3+1]=-2.1;sp[j*3+2]=(Math.random()-.5)*.7;s.v.set((Math.random()-.5)*5,-1-Math.random()*2,(Math.random()-.5)*5)}}else if(on&&rpm>1&&near(0)>.8&&Math.random()<.12){s.l=.5+Math.random()*.6;sp[j*3]=-1.73;sp[j*3+1]=-1.3;sp[j*3+2]=0;s.v.set(-2-Math.random()*3,Math.random()*3.4,(Math.random()-.5)*3)}}}sg.attributes.position.needsUpdate=true;
-// camera and place on screen
-cx+=(mx-cx)*.06;cy+=(my-cy)*.06;if(down===null){drag*=.985}
-const v0=view[i],v1=view[i+1],e=ease(f),half=mix(v0[0],v1[0],e);const narrow=phone?1.09:1,d=phone?Math.max(half*1.08/(2*Math.tan(.2618))/Math.min(1,C.aspect)*.62,half*2.1/(2*Math.tan(.2618))*.95):half*1.25/(2*Math.tan(.2618));
-const ax=mix(v0[1],v1[1],e)+cy*.35,ay=mix(v0[2],v1[2],e)+cx*.9+drag+(calm?0:Math.sin(time*.45)*.13);
-W.rotation.set(ax*.55+.1,ay,0);const bob=near(4);W.position.y=0;W.rotation.z=(Math.random()-.5)*(.012*rpm+(calm?0:.006*bob));
-C.position.set(0,1,d*narrow);C.lookAt(0,mix([.1,.3,0,-.1,.35][i],[.1,.3,0,-.1,.35][i+1],e),0);
-const sh=mix(side[i],side[i+1],e);phone?C.setViewOffset(vw,vh,0,vh*(i==0&&f==0?.1:mix(i?.235:.1,.235,e)),vw,vh):C.setViewOffset(vw,vh,-sh*vw*.235,i==0?-vh*.03*(1-e):0,vw,vh);
-stars.material.opacity=bob;stars.visible=bob>0;
-[tA,tB].forEach((t,k)=>{if(i==2)e<.5?t.copy(cols[2][k]).lerpHSL(mid[k],e*2):t.copy(mid[k]).lerpHSL(cols[3][k],e*2-1);else t.copy(cols[i][k]).lerpHSL(cols[i+1][k],e)});sec.forEach((s,k)=>s.style.opacity=cl(2.1-Math.abs(F-k)*4.6));const st=document.documentElement.style;st.setProperty('--a',tA.getStyle());st.setProperty('--b',tB.getStyle());st.setProperty('--x',phone?'50%':50+sh*23.5+'%');
-const nm=$('#name');nm.style.transform=`translateY(${-F*70}vh) scale(${1+(on?Math.sin(ang*2)*.004*rpm:0)})`;nm.style.visibility=F>1?'hidden':'';
-R.render(S,C);requestAnimationFrame(frame)}
-const tv=new T.Vector3;frame();
+<div id="bar" role="group" aria-label="Switch parts of this website on and off"><span id="msg" aria-live="polite">Switch my website off</span>
+<button role="switch" aria-checked="true" id="h">HTML</button><button role="switch" aria-checked="true" id="c">CSS</button><button role="switch" aria-checked="true" id="j">JS</button></div>
+<script>
+// every flower is drawn here as plain lines; the colours come from the CSS
+const $=(s,e=document)=>e.querySelector(s),$$=s=>[...document.querySelectorAll(s)],I='fill="none" stroke="#14194f" stroke-linejoin="round" stroke-linecap="round"';
+const C=[['#e8192c','#ff6a4d','#ffc61a'],['#ff3d8b','#ffb0d0','#fff'],['#2b3fd6','#7fa4ff','#ffc61a'],['#fff','#ffd9e8','#ff8a1f'],['#8a2bc9','#d79bff','#ffc61a'],['#ff7a1a','#ffd056','#e8192c']];
+const petal=(w,h,a,c,k)=>`<g transform="rotate(${a})"><path class="l" ${I} style="--c:${c}" d="M0 0C${-w} ${-h*.35} ${-w} ${-h*.85} 0 ${-h}C${w} ${-h*.85} ${w} ${-h*.35} 0 0"/><path ${I} stroke-width="0" style="--c:${k}" d="M0 ${-h*.3}C${-w*.42} ${-h*.5} ${-w*.34} ${-h*.8} 0 ${-h*.88}C${w*.1} ${-h*.7} ${w*.06} ${-h*.5} 0 ${-h*.3}"/></g>`;
+const ring=(n,w,h,o,c,k)=>Array.from({length:n},(_,i)=>petal(w,h,o+i*360/n,c,k)).join('');
+const dots=(n,r,z,c)=>Array.from({length:n},(_,i)=>`<circle ${I} stroke-width="1.2" style="--c:${c}" cx="${(r*Math.cos(i*6.283/n)).toFixed(1)}" cy="${(r*Math.sin(i*6.283/n)).toFixed(1)}" r="${z}"/>`).join('');
+const heart=(r,c,d)=>`<circle class="l" ${I} style="--c:${c}" r="${r}"/>`+dots(8,r*.6,r*.15,d);
+const head=(t,[a,b,c])=>t==0?ring(10,15,52,0,a,b)+ring(8,12,36,18,b,c)+heart(13,c,a):
+ t==1?ring(8,23,50,0,a,b)+ring(6,17,34,22,b,a)+ring(5,10,20,0,a,b)+heart(7,c,a):
+ t==2?ring(16,8,54,0,a,b)+ring(16,6,40,11,b,a)+heart(18,c,a):
+ [-64,64,-42,42,-20,20,0].map((g,i)=>petal(17,58-Math.abs(g)*.16,g,i%2?a:a,b)).join('')+[-28,28,0].map(g=>petal(13,38,g,b,c)).join('');
+const leaf=(x,y,s,a)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})"><path class="l" ${I} style="--c:#0b8f43" d="M0 0C10 -24 40 -30 66 -12C46 10 16 14 0 0"/><path ${I} stroke-width="2" style="--c:#7ed957" d="M6 -3C22 -16 42 -18 58 -12C40 -9 22 -6 6 -3"/></g>`;
+// one plant standing on 0,0
+const plant=(t,h,z,c,d=0,b=0)=>`<g class="s" style="--t:${(4+h%7*.5).toFixed(1)}s"><g class="g" style="--d:${d}s"><path ${I} stroke-width="11" d="M0 0Q${b} ${-h*.5} 0 ${-h}"/><path class="st" fill="none" stroke="#fff" stroke-width="6" d="M0 0Q${b} ${-h*.5} 0 ${-h}"/>${leaf(b*.4,-h*.3,z*.8,-18)}<g transform="scale(-1 1)">${leaf(-b*.45,-h*.48,z*.7,-14)}</g></g><g transform="translate(0 ${-h})"><g class="h" style="--d:${d}s"><g transform="scale(${z})">${head(t,c)}</g></g></g></g>`;
+const at=(x,y,s)=>`<g transform="translate(${x} ${y})">${s}</g>`;
+let seed=5;const R=()=>(seed=seed*16807%2147483647)/2147483647;
+function garden(){seed=5;const w=innerWidth,H=$('#top').clientHeight||700,small=w<821,y=H-68;let a='',b='';
+ const n=Math.round(w/(small?62:96));
+ for(let i=0;i<=n;i++){const u=i/n,x=u*w,mid=small?Math.abs(u-.5)<.34:u>.56&&u<.9,hi=small?H*(.08+R()*.14)+(Math.abs(u-.5)>.42?H*.1:0):(u<.56?H*(.08+R()*.13):H*(.3+R()*.3));
+  a+=at(x,y,plant(i%4,hi,small?.72:1.05,C[(i*5+1)%6],+(R()*.8).toFixed(2),R()*40-20));
+  b+=at(x+w/n*.5,y,plant((i+2)%4,mid?(small?16:20)+R()*(small?14:26):40+R()*40,small?.62:.86,C[(i*3+2)%6],+(.4+R()*.8).toFixed(2),R()*20-10))}
+ for(const[s,h]of[['#back',a],['#front',b]]){const e=$(s);e.setAttribute('viewBox',`0 0 ${w} ${H}`);e.innerHTML=h}}
+garden();let W=innerWidth;addEventListener('resize',()=>{if(innerWidth!=W){W=innerWidth;garden()}});
+$$('[data-f]').forEach(e=>{const f=+e.dataset.f;e.innerHTML=at(120,186,leaf(0,0,1.3,-24)+`<g transform="scale(-1 1)">${leaf(0,0,1.3,-24)}</g>`)+at(120,f==3?136:96,`<g transform="scale(${f==3?1.75:1.5})">${head(f,C[[0,4,2,1][f]])}</g>`)});
+$$('[data-s]').forEach(e=>{const s=+e.dataset.s;e.innerHTML=at(150,330,s==3?plant(0,210,1.75,C[0],0,24):s==2?plant(1,190,1.6,C[1],.2,-24):s==1?`<g class="s"><path ${I} stroke-width="11" d="M0 0Q16 -80 0 -160"/><path class="st" fill="none" stroke="#fff" stroke-width="6" d="M0 0Q16 -80 0 -160"/>${leaf(8,-50,1,-18)}<g transform="scale(-1 1)">${leaf(-8,-84,.9,-14)}</g>${at(0,-154,petal(26,76,0,C[5][0],C[5][1])+petal(13,46,-26,'#0b8f43','#7ed957')+petal(13,46,26,'#0b8f43','#7ed957'))}</g>`:`<g class="s"><path ${I} stroke-width="9" d="M0 0Q6 -30 0 -56"/><path class="st" fill="none" stroke="#fff" stroke-width="5" d="M0 0Q6 -30 0 -56"/>${leaf(0,-54,1,-26)}<g transform="scale(-1 1)">${leaf(0,-54,1,-26)}</g></g>`)});
+$$('[data-l]').forEach(e=>e.innerHTML=+e.dataset.l?leaf(-3,32,1,-4):at(14,40,`<g transform="rotate(62)">${petal(10,42,0,C[1][0],C[1][1])}</g>`));
+$('#fly').innerHTML=`<g>${[1,-1].map(s=>`<g transform="scale(${s} 1)"><path class="l" ${I} style="--c:#2b3fd6" d="M1 0C6 -22 26 -24 25 -8C24 2 10 3 1 0"/><path class="l" ${I} style="--c:#ff3d8b" d="M1 1C12 2 22 8 16 17C10 22 3 12 1 1"/><circle ${I} style="--c:#fff" cx="17" cy="-10" r="3.4"/></g>`).join('')}</g><path ${I} stroke-width="4" d="M0 -8V11"/>`;
+// JavaScript part: plant where people tap, and a butterfly that follows
+let live=true,count=0,px=innerWidth*.45,py=190,bx=px,by=py;const top_=$('#top');
+function grow(x,y){const H=top_.clientHeight,g=document.createElementNS('http://www.w3.org/2000/svg','g'),h=Math.max(50,H-68-y);g.setAttribute('transform',`translate(${x} ${H-68})`);g.innerHTML=plant(count%4,h,(innerWidth<821?.8:1.15)+count%3*.14,C[count*5%6],0,(count%5-2)*9);$('#front').append(g);g.dataset.n=++count;const o=$$('[data-n]');if(o.length>30)o[0].remove()}
+top_.addEventListener('click',e=>{if(!live)return;if(e.target.id=='plant'){const r=innerWidth<821;return grow(innerWidth*(.06+Math.random()*(r?.88:.44)),top_.clientHeight*(r?.66+Math.random()*.2:.68+Math.random()*.16))}const b=top_.getBoundingClientRect();grow(e.clientX-b.left,e.clientY-b.top)});
+addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY+scrollY});
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+(function f(t){if(live&&!calm&&scrollY<innerHeight){bx+=(px-bx)*.035;by+=(Math.min(py,top_.clientHeight-60)-by)*.035;const d=Math.max(-28,Math.min(28,(px-bx)*.2));$('#fly').style.transform=`translate(${bx-27+Math.sin(t/420)*22}px,${by-56+Math.cos(t/310)*16}px) rotate(${d}deg)`}requestAnimationFrame(f)})(0);
+// the switches really turn the CSS and the JavaScript off
+const say=()=>{const c=$('#c').ariaChecked=='true',j=$('#j').ariaChecked=='true';$('#msg').textContent=c&&j?'All on: it is alive':c?'No JS: nothing moves':j?'No CSS: no colour':'Only HTML: words and lines'};
+const flip=b=>{const on=b.getAttribute('aria-checked')!='true';b.setAttribute('aria-checked',on);return on};
+$('#h').onclick=()=>$('#msg').textContent='HTML stays: it holds the page';
+$('#c').onclick=e=>{$('#paint').disabled=!flip(e.currentTarget);scrollTo(0,0);garden();say()};
+$('#j').onclick=e=>{live=flip(e.currentTarget);document.body.classList.toggle('still',!live);say()};
 </script>
 </body>
 </html>
