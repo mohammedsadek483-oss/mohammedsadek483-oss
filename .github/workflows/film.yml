@@ -3,21 +3,49 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [film/studio.html, .github/workflows/film.yml]
+    paths: [art/studio.html, .github/workflows/film.yml]
 permissions:
   contents: write
 jobs:
   film:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - name: Get the camera ready
         run: |
-          pip install playwright pillow
+          pip install playwright pillow numpy rembg onnxruntime
           python -m playwright install --with-deps chromium
+      - name: Cut the photo out of its wall
+        working-directory: art
+        run: |
+          curl -sfL -o /tmp/me.jpg "https://avatars.githubusercontent.com/u/340905746?v=4"
+          cat > /tmp/cut.py <<'EOF'
+          import numpy as np
+          from PIL import Image, ImageFilter
+          from rembg import remove, new_session
+          im = Image.open('/tmp/me.jpg').convert('RGB').resize((1380, 1380), Image.LANCZOS)
+          m = remove(im, session=new_session('isnet-general-use'), only_mask=True)
+          a = np.asarray(m).astype(float) / 255
+          I = np.asarray(im).astype(float) / 255
+          pic = lambda x: Image.fromarray((x * 255).astype('uint8'))
+          num = lambda x: np.asarray(x) / 255.
+          # the wall is light and plain: work out how much wall is in each edge pixel
+          bg = np.array([.93, .935, .95])
+          k = np.clip((bg.mean() - I.mean(2)) / (bg.mean() - .16), 0, 1)
+          near = num(pic((a > .5) * 1.).filter(ImageFilter.MinFilter(25))) > 0
+          skin = np.clip((I[..., 0] - I[..., 2] - .03) / .05, 0, 1)
+          sk = num(pic(skin).filter(ImageFilter.MedianFilter(9)).filter(ImageFilter.GaussianBlur(5)))
+          soft = num(pic(a).filter(ImageFilter.MinFilter(7)).filter(ImageFilter.GaussianBlur(2.2)))
+          hair = np.where(near, a, np.where(a > .01, np.minimum(k * 1.15, 1), 0))
+          a = hair * (1 - sk) + soft * sk
+          F = np.clip((I - (1 - a[..., None]) * bg) / np.maximum(a[..., None], .08), 0, 1)
+          F = F * (1 - sk[..., None]) + I * sk[..., None]
+          pic(np.dstack([F, a])).resize((920, 920), Image.LANCZOS).crop((0, 0, 920, 836)).save('me.png')
+          EOF
+          python /tmp/cut.py
       - name: Film
-        working-directory: film
+        working-directory: art
         run: |
           python -m http.server 8000 >/dev/null 2>&1 &
           sleep 2
@@ -25,33 +53,39 @@ jobs:
           import io, os
           from playwright.sync_api import sync_playwright
           from PIL import Image, ImageDraw
-          mask = Image.new('L', (2800, 1520), 0)
-          ImageDraw.Draw(mask).rounded_rectangle((0, 0, 2799, 1519), 64, fill=255)
-          mask = mask.resize((1400, 760), Image.LANCZOS)
           N = 48
           with sync_playwright() as p:
               b = p.chromium.launch(args=['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'])
-              for s, name in enumerate(['hero', 'services', 'projects', 'training', 'work']):
-                  page = b.new_page(viewport={'width': 1400, 'height': 760})
+              for s in ['hero', 'stats', 'journey', 'p-portfolio', 'p-landing', 'p-shop', 'p-stack']:
+                  W, H = (700, 560) if s[:2] == 'p-' else (1400, 640 if s == 'hero' else 660)
+                  m = Image.new('L', (W * 2, H * 2), 0)
+                  ImageDraw.Draw(m).rounded_rectangle((0, 0, W * 2 - 1, H * 2 - 1), 56, fill=255)
+                  m = m.resize((W, H), Image.LANCZOS)
+                  page = b.new_page(viewport={'width': W, 'height': H})
                   page.goto(f'http://localhost:8000/studio.html?shot={s}')
                   page.wait_for_function('window.ready', timeout=120000)
-                  frames = []
+                  fr = []
                   for i in range(N):
                       page.evaluate(f'draw({i / N})')
                       im = Image.open(io.BytesIO(page.screenshot(timeout=120000))).convert('RGB')
-                      im.putalpha(mask)
-                      frames.append(im)
-                  frames[0].save(name + '.webp', save_all=True, append_images=frames[1:], duration=75, loop=0, quality=80, method=4)
-                  frames[N // 2].save(name + '-still.webp', quality=88)
-                  print(name, os.path.getsize(name + '.webp') // 1024, 'KB', flush=True)
+                      im.putalpha(m)
+                      fr.append(im)
+                  fr[0].save(s + '.webp', save_all=True, append_images=fr[1:], duration=90, loop=0, quality=74, method=4)
+                  fr[0].save(s + '-still.webp', quality=86)
+                  print(s, os.path.getsize(s + '.webp') // 1024, 'KB', flush=True)
                   page.close()
+              page = b.new_page(viewport={'width': 800, 'height': 420})
+              page.goto('http://localhost:8000/studio.html?shot=buttons')
+              page.wait_for_function('window.ready', timeout=60000)
+              for k in ['portfolio', 'email', 'cv']:
+                  page.locator('#' + k).screenshot(path=f'btn-{k}.png', omit_background=True)
           EOF
           python /tmp/film.py
       - name: Save the pictures
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add film/*.webp
+          git add art
           git commit -m "New 3D profile pictures" || exit 0
           git pull --rebase
           git push
