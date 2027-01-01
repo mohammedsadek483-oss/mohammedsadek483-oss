@@ -36,7 +36,7 @@ svg{fill:none;stroke-linecap:round;stroke-linejoin:round}
 <div class="pic" id="banner"><svg viewBox="0 0 1200 440"></svg><div><h1>Mohammed<br>Sadek</h1><p>Junior web developer</p><p>Teknaf, Cox's Bazar, Bangladesh</p></div></div>
 <div id="btns"></div>
 <div class="pic" id="stats">
-<div><p class="n">5</p><b>trainings done</b><small>CNRS, BRAC University</small></div>
+<div><p class="n">6</p><b>trainings done</b><small>CNRS, BRAC University</small></div>
 <div><p class="n">3</p><b>web languages</b><small>HTML, CSS, JavaScript</small></div>
 <div><p class="n">2</p><b>projects done</b><small>and one coming soon</small></div>
 <div><p class="n">4</p><b>services</b><small>from design to fixing</small></div>
@@ -73,7 +73,7 @@ const art={
 'p-shop':['Online shop','My next big project','Soon',`<path d="M170 116h460l34 74H136z" fill="#0b0f3b" stroke="${B}" stroke-width="7"/>${[0,1,2,3,4,5].map(i=>`<path d="M${136+i*88} 190h88v20a44 44 0 0 1-88 0z" fill="${i%2?'#fff':K}"/>`).join('')}<path d="M170 236v116h460V236" stroke="${B}" stroke-width="7"/><path d="M320 262h160l12 90H308z" fill="${Y}"/><path d="M358 288v-20a42 42 0 0 1 84 0v20" stroke="#0b0f3b" stroke-width="9"/>`],
 'p-stack':['Full-stack app','Front, server and data','Learning',[[250,'#2733a6'],[180,K],[110,Y]].map(([y,c])=>`<path d="m400 ${y-62} 190 76-190 76-190-76z" fill="${c}" stroke="#0b0f3b" stroke-width="8"/>`).join('')+`<path d="m372 104-26 20 26 20M428 104l26 20-26 20M408 98l-16 52" stroke="#0b0f3b" stroke-width="9"/>`]};
 for(const k in art){const[t,p,s,d]=art[k];$('#'+k).innerHTML=`<svg viewBox="0 0 800 500"><defs><radialGradient id="r${k}" cx=".8" cy=".1" r="1"><stop stop-color="#3a46cf"/><stop offset="1" stop-color="#11164f"/></radialGradient></defs><rect width="800" height="500" fill="url(#r${k})"/>${stars(26,800,320)}${d}</svg><div><h2>${t}</h2><p>${p}</p><i>${s}</i></div>`}
-const J=[['pc','Done','ICT','CNRS'],['book','Done','LIT','BRAC University'],['heart','Done','CHW','CNRS'],['code','Done','Web','HTML, CSS, JS'],['talk','Now','React','and English'],['stack','Next','Full-stack','and Upwork']];
+const J=[['heart','2024','CHW','CNRS'],['book','2025','LIT','BRAC University'],['pc','Done','ICT','CNRS'],['code','Done','Web','HTML, CSS, JS'],['talk','Now','React','and English'],['stack','Next','Full-stack','and Upwork']];
 const py=i=>112-i*5+(i%2?8:-6);
 const line=`M-40 124 `+J.map((_,i)=>`L${100+i*200} ${py(i)}`).join(' ')+` L1240 74`;
 $('#journey').innerHTML=J.map(([n,s,t,p],i)=>{const c=i>3?Y:B,y=py(i);return `<div class="s" id="journey-${i+1}" style="--c:${c}"><svg viewBox="${i*200} 0 1200 330"><defs><linearGradient id="j${i}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="200"><stop stop-color="#0b0f3b"/><stop offset="1" stop-color="#2f3bbd"/></linearGradient></defs><rect x="0" width="1200" height="330" rx="26" fill="url(#j${i})"/><path d="${line}" stroke="${Y}" stroke-width="6"/><circle cx="${100+i*200}" cy="${y}" r="58" fill="#090c32" stroke="${c}" stroke-width="7"/><g transform="translate(${67+i*200} ${y-33}) scale(2.75)" stroke="#fff" stroke-width="1.900">${IC[n]}</g></svg><div style="position:relative"><b>${s}</b><strong>${t}</strong><span>${p}</span></div></div>`}).join('');
