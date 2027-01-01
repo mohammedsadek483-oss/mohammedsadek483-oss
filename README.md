@@ -23,7 +23,7 @@
 - **Goal:** full-stack developer and Top Rated on Upwork
 - **Open to:** freelance work
 
-<a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/gear.html#learn"><img src="art/stats.png" width="100%" alt="5 trainings done with CNRS and BRAC University. 3 web languages: HTML, CSS and JavaScript. 2 projects done. 4 services. Learning React now. Open to new work."></a>
+<a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/gear.html#learn"><img src="art/stats.png" width="100%" alt="6 trainings done with CNRS and BRAC University. 3 web languages: HTML, CSS and JavaScript. 2 projects done. 4 services. Learning React now. Open to new work."></a>
 
 ## My projects
 
@@ -45,16 +45,16 @@
 
 Click a step to learn more.
 
-<p><a href="https://cnrs.org.bd/"><img src="art/journey-1.png" width="16.66%" alt="Done: Advanced ICT course at CNRS"></a><a href="https://www.bracu.ac.bd/"><img src="art/journey-2.png" width="16.66%" alt="Done: LIT Training from BRAC University"></a><a href="https://cnrs.org.bd/"><img src="art/journey-3.png" width="16.66%" alt="Done: CHW Training at CNRS"></a><a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/gear.html#do"><img src="art/journey-4.png" width="16.66%" alt="Done: web with HTML, CSS and JavaScript"></a><a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/gear.html#learn"><img src="art/journey-5.png" width="16.66%" alt="Now: React and English"></a><a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/gear.html#work"><img src="art/journey-6.png" width="16.66%" alt="Next: full-stack and Upwork"></a></p>
+<p><a href="https://cnrs.org.bd/"><img src="art/journey-1.png" width="16.66%" alt="2024: CHW Training at CNRS"></a><a href="https://www.bracu.ac.bd/"><img src="art/journey-2.png" width="16.66%" alt="2025: LIT Training from BRAC University"></a><a href="https://cnrs.org.bd/"><img src="art/journey-3.png" width="16.66%" alt="Done: Advanced ICT course at CNRS"></a><a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/gear.html#do"><img src="art/journey-4.png" width="16.66%" alt="Done: web with HTML, CSS and JavaScript"></a><a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/gear.html#learn"><img src="art/journey-5.png" width="16.66%" alt="Now: React and English"></a><a href="https://mohammedsadek483-oss.github.io/mohammedsadek483-oss/gear.html#work"><img src="art/journey-6.png" width="16.66%" alt="Next: full-stack and Upwork"></a></p>
 
 <details>
 <summary>Read my journey as text</summary>
 
 | Step | What |
 | --- | --- |
+| 2024 | CHW Training, CNRS |
+| 2025 | LIT Training, BRAC University |
 | Done | Advanced ICT course, CNRS |
-| Done | LIT Training, BRAC University |
-| Done | CHW Training, CNRS |
 | Done | Websites with HTML, CSS and JavaScript |
 | Now | React.js and spoken English |
 | Next | Full-stack projects and freelancing on Upwork |
@@ -72,25 +72,26 @@ Click a step to learn more.
 
 ## Training
 
-I have finished 5 trainings. Click a group title to open or close its list.
+I have finished 6 trainings. Click a group title to open or close its list.
 
 <details open>
 <summary><b>Computers and technology</b> (2)</summary>
 
-| Training | From |
-| --- | --- |
-| Advanced ICT course | CNRS |
-| LIT Training | BRAC University |
+| Training | From | Year |
+| --- | --- | --- |
+| Advanced ICT course | CNRS | Done |
+| LIT Training | BRAC University | 2025 |
 
 </details>
 
 <details>
-<summary><b>Community and technical</b> (3)</summary>
+<summary><b>Community and technical</b> (4)</summary>
 
-| Training | From |
-| --- | --- |
-| CHW Training | CNRS |
-| Small Engine Mechanic, Level 1 and Level 2 | CNRS |
+| Training | From | Year |
+| --- | --- | --- |
+| CHW Training | CNRS | 2024 |
+| Small Engine Mechanic, Level 1 and Level 2 | CNRS | 2026 |
+| Automotive Mechanic | | 2026 |
 
 </details>
 
