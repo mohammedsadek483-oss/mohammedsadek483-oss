@@ -69,7 +69,7 @@ if(shot==2){floor.position.y=-2.75;
 add(mesh(box(8.4,4.9,.24,.12),white));add(mesh(box(8.4,.5,.3,.1),chrome,0,2.2,.02));[red,brass,green].forEach((m,i)=>add(mesh(cyl(.11,.11,.14),m,-3.85+i*.32,2.2,.18,H)));
 add(mesh(box(7.9,2,.16,.08),green,0,.85,.2));const f=add(flywheel());f.position.set(2.75,.85,.5);f.scale.setScalar(.72);
 [[-2.68,chrome],[0,brass],[2.68,black]].forEach(([x,m])=>add(mesh(box(2.54,1.75,.16,.08),m===black?black:white,x,-1.25,.2)));
-const l=text(8.4,4.9,x=>{const p=(s,X,Y,z,c)=>{x.fillStyle=c;x.font=`500 ${z}px Jost`;x.fillText(s,X,Y)};p('Personal',.55,1.5,.62,'#fff');p('Portfolio',.55,2.08,.62,'#fff');p('Done',.57,2.49,.38,'#f0c76a');
+const l=text(8.4,4.9,x=>{const p=(s,X,Y,z,c)=>{x.fillStyle=c;x.save();x.scale(.01,.01);x.font=`500 ${z*100}px Jost`;x.fillText(s,X*100,Y*100);x.restore()};p('Personal',.55,1.36,.58,'#fff');p('Portfolio',.55,1.88,.58,'#fff');p('Done',.57,2.35,.38,'#f0c76a');
 [['Landing','Page','Done',.45,0],['Online','Shop','Coming soon',3.13,0],['Full-','Stack','Learning',5.81,1]].forEach(([a,b,s,X,d])=>{p(a,X,3.44,.46,d?'#fff':'#0a2b20');p(b,X,3.88,.46,d?'#fff':'#0a2b20');p(s,X,4.35,.38,d?'#f0c76a':'#8a6414')})});l.position.z=.3;add(l);
 const pl=add(plug()),pi=add(pist()),hx=add(hex());pl.rotation.set(.3,0,-.5);
 const d=new Image;d.crossOrigin='anonymous';await new Promise(r=>{d.onload=d.onerror=r;d.src='https://avatars.githubusercontent.com/u/340905746?v=4'});
