@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>Profile pictures</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500..800&family=Young+Serif&display=block">
+<style>
+:root{--night:#0b0f3b;--deep:#141a5e;--blue:#2733a6;--sun:#ffc233;--sky:#8fd0ff;--coral:#ff7a59}
+*{margin:0;box-sizing:border-box}
+body{width:1240px;padding:20px;background:transparent;color:#fff;font:600 30px/1.2 Figtree,sans-serif}
+.pic{position:relative;overflow:hidden;width:1200px;border-radius:30px;margin-bottom:30px;background:var(--night)}
+.pic>svg{position:absolute;inset:0;width:100%;height:100%}
+h1,h2,.n{font-family:'Young Serif',serif;font-weight:400;line-height:1}
+svg{fill:none;stroke-linecap:round;stroke-linejoin:round}
+#banner{height:440px}
+#banner div{position:absolute;left:62px;top:62px}
+#banner h1{font-size:112px;line-height:.98}
+#banner p{margin-top:24px;font-size:38px;font-weight:700;color:var(--sun)}
+#banner p+p{margin-top:8px;font-size:32px;font-weight:600;color:#fff}
+#btns{display:flex;flex-wrap:wrap;gap:20px;width:1200px;margin-bottom:30px}
+.b{display:flex;align-items:center;justify-content:center;gap:16px;width:330px;height:96px;border-radius:48px;background:var(--night);border:4px solid var(--sun);font-size:39px;font-weight:700}
+.b svg{width:44px;height:44px;stroke:var(--sun);stroke-width:2.2}
+.b:nth-child(even){border-color:var(--sky)}.b:nth-child(even) svg{stroke:var(--sky)}
+#stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:22px;background:linear-gradient(115deg,var(--night) 30%,var(--blue))}
+#stats div{height:212px;padding:26px 24px 0 28px;border-radius:20px;background:#090c32;border:2px solid #3b47b8}
+#stats .n{font-size:68px;font-variant-numeric:lining-nums;color:var(--sun)}
+#stats div:nth-child(even) .n{color:var(--sky)}
+#stats b{display:block;margin-top:14px;font-size:36px;font-weight:700}
+#stats small{display:block;margin-top:3px;font-size:28px;font-weight:500;color:#d5dbff}
+.card{width:800px;height:500px;border-radius:38px}
+.card div{position:absolute;left:0;right:0;bottom:0;height:164px;padding:28px 36px;background:#090c32;border-top:5px solid var(--c)}
+.card h2{font-size:56px}.card p{margin-top:10px;font-size:34px;font-weight:500;color:#d5dbff}
+.card i{position:absolute;right:30px;top:28px;font:700 30px Figtree;color:var(--c);border:3px solid;border-radius:40px;padding:8px 22px}
+#journey{display:flex;width:1200px;border-radius:0;background:none;overflow:visible}
+.s{position:relative;width:200px;height:330px;text-align:center;overflow:hidden;padding-top:178px}
+.s svg{position:absolute;left:0;top:0;width:1200px;height:330px}
+.s b{display:block;font-size:26px;color:var(--c)}.s strong{display:block;font-size:31px;font-weight:800;line-height:1.05;margin-top:5px}.s span{display:block;font-size:25px;font-weight:500;line-height:1.1;margin-top:5px;color:#e3e7ff}
+</style>
+<body>
+<div class="pic" id="banner"><svg viewBox="0 0 1200 440"></svg><div><h1>Mohammed<br>Sadek</h1><p>Junior web developer</p><p>Teknaf, Cox's Bazar, Bangladesh</p></div></div>
+<div id="btns"></div>
+<div class="pic" id="stats">
+<div><p class="n">5</p><b>trainings done</b><small>CNRS, BRAC University</small></div>
+<div><p class="n">3</p><b>web languages</b><small>HTML, CSS, JavaScript</small></div>
+<div><p class="n">2</p><b>projects done</b><small>and one coming soon</small></div>
+<div><p class="n">4</p><b>services</b><small>from design to fixing</small></div>
+<div><p class="n">React</p><b>learning now</b><small>with spoken English</small></div>
+<div><p class="n">Open</p><b>to new work</b><small>freelance projects</small></div>
+</div>
+<div class="pic card" id="p-portfolio" style="--c:#ffc233"></div>
+<div class="pic card" id="p-landing" style="--c:#8fd0ff"></div>
+<div class="pic card" id="p-shop" style="--c:#8fd0ff"></div>
+<div class="pic card" id="p-stack" style="--c:#ffc233"></div>
+<div class="pic" id="journey"></div>
+<script>
+const $=s=>document.querySelector(s),Y='#ffc233',B='#8fd0ff',K='#ff7a59';
+let seed=11;const R=()=>(seed=seed*16807%2147483647)/2147483647;
+const stars=(n,w,h)=>Array.from({length:n},()=>`<circle cx="${(R()*w).toFixed()}" cy="${(R()*h).toFixed()}" r="${(1+R()*2.2).toFixed(1)}" fill="#fff" opacity="${(.35+R()*.6).toFixed(2)}"/>`).join('');
+const spark=(x,y,s,c)=>`<path transform="translate(${x} ${y}) scale(${s})" fill="${c}" d="M0-20Q3-3 20 0 3 3 0 20-3 3-20 0-3-3 0-20"/>`;
+const hill=(y,a,c,p)=>{let d=`M0 440V${y}`;for(let x=0;x<=1200;x+=20)d+=`L${x} ${(y-a*Math.sin(x/170+p)-a*.5*Math.sin(x/71+p*2)).toFixed(1)}`;return `<path fill="${c}" d="${d}V440Z"/>`};
+// the photo is the sun that comes up behind the hills of Teknaf
+const X=962,U=214;
+$('#banner svg').innerHTML=`<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0b0f3b"/><stop offset=".55" stop-color="#1c2482"/><stop offset="1" stop-color="#4a3bb5"/></linearGradient><radialGradient id="h"><stop offset=".45" stop-color="#ffc233" stop-opacity=".75"/><stop offset=".7" stop-color="#ff7a59" stop-opacity=".28"/><stop offset="1" stop-color="#ff7a59" stop-opacity="0"/></radialGradient><clipPath id="k"><circle cx="${X}" cy="${U}" r="164"/></clipPath><linearGradient id="d" x2="0" y2="1"><stop stop-color="#ffe9ae"/><stop offset="1" stop-color="#ffb02e"/></linearGradient></defs>
+<rect width="1200" height="440" fill="url(#g)"/>${stars(70,1200,300)}<circle cx="${X}" cy="${U}" r="380" fill="url(#h)"/>
+${hill(338,22,'#2d37a8',1.1)}${hill(374,18,'#1b2380',2.6)}${hill(412,12,'#0b0f3b',4.2)}
+<circle cx="${X}" cy="${U}" r="182" fill="${Y}"/><circle cx="${X}" cy="${U}" r="172" fill="#0b0f3b"/><circle cx="${X}" cy="${U}" r="164" fill="url(#d)"/>
+<image clip-path="url(#k)" href="me.png" x="${X-200}" y="${U-142}" width="400"/>
+${spark(752,186,1,Y)}${spark(1158,62,.9,B)}${spark(716,318,.7,B)}`;
+const IC={page:'<path d="M3 5h18v14H3zM3 9.5h18"/>',bag:'<path d="M5 8h14l1 12H4zM9 8V6a3 3 0 0 1 6 0v2"/>',grid:'<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>',cap:'<path d="m2 9 10-5 10 5-10 5zM6 11.5V17c3 2.6 9 2.6 12 0v-5.500"/>',hand:'<path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/>',mail:'<path d="M3 5h18v14H3zM3 6.500l9 6.500 9-6.500"/>',
+pc:'<path d="M5 5h14v10H5zM2.500 19h19"/>',book:'<path d="M12 7c-2-1.600-5-2-9-2v13c4 0 7 .4 9 2 2-1.600 5-2 9-2V5c-4 0-7 .4-9 2zM12 7v13"/>',heart:'<path d="M12 20C4 14.500 3 11 3 8.800A4.600 4.600 0 0 1 12 7a4.600 4.600 0 0 1 9 1.800c0 2.200-1 5.700-9 11.200z"/>',code:'<path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.500 5l-3 14"/>',talk:'<path d="M3 4h18v12H11l-5 4v-4H3zM8 10h.01M12 10h.01M16 10h.01"/>',stack:'<path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/>'};
+$('#btns').innerHTML=[['portfolio','page','Portfolio'],['hire','hand','Hire me'],['services','grid','Services'],['projects','stack','Projects'],['training','cap','Training'],['email','mail','Email me']].map(([i,n,t])=>`<div class="b" id="btn-${i}"><svg viewBox="0 0 24 24">${IC[n]}</svg>${t}</div>`).join('');
+const petals=(n,r,w,h,c)=>Array.from({length:n},(_,i)=>`<ellipse cx="0" cy="${-r}" rx="${w}" ry="${h}" fill="${c}" transform="rotate(${i*360/n})"/>`).join('');
+const win=(x,y,w,h,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" fill="#0b0f3b" stroke="${c}" stroke-width="7"/><path d="M${x} ${y+46}h${w}" stroke="${c}" stroke-width="5"/>${[26,50,74].map((d,i)=>`<circle cx="${x+d}" cy="${y+24}" r="7" fill="${[K,Y,B][i]}"/>`).join('')}`;
+const art={
+'p-portfolio':['Portfolio','My website, a living garden','Live',win(170,46,460,330,Y)+`<path d="M220 136h150M220 170h110" stroke="#fff" stroke-width="13"/><path d="M220 206h130" stroke="#6f7be0" stroke-width="9"/><rect x="220" y="240" width="120" height="42" rx="21" fill="${K}"/><path d="M500 340V236" stroke="#58d68d" stroke-width="10"/><path d="M500 304c26-30 56-26 62-24-8 22-34 34-62 24zM500 322c-24-26-50-22-58-18 8 20 32 30 58 18z" fill="#58d68d"/><g transform="translate(500 192)">${petals(9,38,17,32,K)}${petals(9,22,10,18,Y)}<circle r="17" fill="#fff"/></g>`],
+'p-landing':['Landing page','One clear page, one goal','Done',win(230,40,340,340,B)+`<circle cx="400" cy="160" r="52" fill="${Y}"/><path d="M230 232q60-60 120-16t110-14 110 0v64H230z" fill="#2733a6"/><path d="M300 268h200" stroke="#fff" stroke-width="13"/><rect x="330" y="292" width="140" height="36" rx="18" fill="${B}"/><path d="m452 300 62 24-27 9-10 27z" fill="#fff" stroke="#0b0f3b" stroke-width="5"/>`],
+'p-shop':['Online shop','My next big project','Soon',`<path d="M170 116h460l34 74H136z" fill="#0b0f3b" stroke="${B}" stroke-width="7"/>${[0,1,2,3,4,5].map(i=>`<path d="M${136+i*88} 190h88v20a44 44 0 0 1-88 0z" fill="${i%2?'#fff':K}"/>`).join('')}<path d="M170 236v116h460V236" stroke="${B}" stroke-width="7"/><path d="M320 262h160l12 90H308z" fill="${Y}"/><path d="M358 288v-20a42 42 0 0 1 84 0v20" stroke="#0b0f3b" stroke-width="9"/>`],
+'p-stack':['Full-stack app','Front, server and data','Learning',[[250,'#2733a6'],[180,K],[110,Y]].map(([y,c])=>`<path d="m400 ${y-62} 190 76-190 76-190-76z" fill="${c}" stroke="#0b0f3b" stroke-width="8"/>`).join('')+`<path d="m372 104-26 20 26 20M428 104l26 20-26 20M408 98l-16 52" stroke="#0b0f3b" stroke-width="9"/>`]};
+for(const k in art){const[t,p,s,d]=art[k];$('#'+k).innerHTML=`<svg viewBox="0 0 800 500"><defs><radialGradient id="r${k}" cx=".8" cy=".1" r="1"><stop stop-color="#3a46cf"/><stop offset="1" stop-color="#11164f"/></radialGradient></defs><rect width="800" height="500" fill="url(#r${k})"/>${stars(26,800,320)}${d}</svg><div><h2>${t}</h2><p>${p}</p><i>${s}</i></div>`}
+const J=[['pc','Done','ICT','CNRS'],['book','Done','LIT','BRAC University'],['heart','Done','CHW','CNRS'],['code','Done','Web','HTML, CSS, JS'],['talk','Now','React','and English'],['stack','Next','Full-stack','and Upwork']];
+const py=i=>112-i*5+(i%2?8:-6);
+const line=`M-40 124 `+J.map((_,i)=>`L${100+i*200} ${py(i)}`).join(' ')+` L1240 74`;
+$('#journey').innerHTML=J.map(([n,s,t,p],i)=>{const c=i>3?Y:B,y=py(i);return `<div class="s" id="journey-${i+1}" style="--c:${c}"><svg viewBox="${i*200} 0 1200 330"><defs><linearGradient id="j${i}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="200"><stop stop-color="#0b0f3b"/><stop offset="1" stop-color="#2f3bbd"/></linearGradient></defs><rect x="0" width="1200" height="330" rx="26" fill="url(#j${i})"/><path d="${line}" stroke="${Y}" stroke-width="6"/><circle cx="${100+i*200}" cy="${y}" r="58" fill="#090c32" stroke="${c}" stroke-width="7"/><g transform="translate(${67+i*200} ${y-33}) scale(2.75)" stroke="#fff" stroke-width="1.900">${IC[n]}</g></svg><div style="position:relative"><b>${s}</b><strong>${t}</strong><span>${p}</span></div></div>`}).join('');
+document.fonts.ready.then(()=>document.body.dataset.ready=1);
+</script>
